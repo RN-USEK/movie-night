@@ -1,6 +1,6 @@
 # Movie Night
 
-**CSC610 Big Data project — teacher presentation**
+**CSC610 Big Data project**
 
 Movie Night is a local prototype for choosing movies and genres to feature on a streaming homepage. MongoDB serves the catalogue and watchlists. Spark reads that catalogue through the connector, cleans MovieLens ratings and tags, answers six analytical questions, and publishes gold tables back to MongoDB. Streamlit then reads those published collections.
 
@@ -537,61 +537,7 @@ This recorded study used silver run `20261110T100713Z` on Linux. On the full coh
 
 ---
 
-## 13. Limits we can defend
-
-- The prototype is local. MongoDB runs in Docker. Spark, the CLI, and Streamlit run on the host.
-- Viewer selection is a demo control. MovieLens ids are not authenticated accounts.
-- Watchlist existence checks live in the write function. MongoDB does not enforce those references.
-- Rating activity is the engagement proxy. The project does not measure watches or retention.
-- Index times and Spark times are recorded observations from the saved studies.
-- Broadcast and scaling evidence currently come from the earlier Linux run named above. Silver, analytics, publication, and ALS evidence come from `20261218T155006Z`.
-- Smoke ALS cannot publish a full list: the fixture has too few eligible titles. Course ALS can.
-
----
-
-## 14. Demo path
-
-1. Show one movie document and the embed/reference table.
-2. Run O1 and O3 from the CLI, or open the same card on the Catalogue page.
-3. Show the O2 or O7 explain table: collection scan before the index, index scan after.
-4. Show the A2 or A5 SQL and the measured answer.
-5. Change the dashboard genre and say that this click is a MongoDB gold query.
-
-With MongoDB already running:
-
-```text
-python -m project query --profile course O1 --movie-id 1
-python -m project query --profile course O3 --prefix "toy story"
-python -m streamlit run dashboard/app.py
-```
-
-Full setup and stage commands: [docs/running.md](docs/running.md).
-
----
-
-## 15. Questions we expect
-
-**Why not store all 32 million ratings in MongoDB?**  
-The catalogue questions need movies, users, and watchlists. The rating history is a batch fact table. Spark reads it from CSV, writes Parquet, and publishes only the small gold answers.
-
-**Why not answer A1–A6 with MongoDB aggregations?**  
-Those questions scan millions of rating events, join a movie dimension, explode genres, and apply windows or approximate percentiles. That is the Spark batch job. After the answer exists, MongoDB serves the small result.
-
-**Why embed tags and reference watchlists?**  
-The card reads a bounded tag summary with the movie. A watchlist grows one pair at a time, and a repeat save must stay one document.
-
-**What did the index change?**  
-O2 and O3 stopped scanning 87,585 documents and stopped the blocking sort. O7 used the multikey index to examine 40 documents, then still unwound and sorted the matched tag entries.
-
-**Why does the dashboard not query silver Parquet?**  
-Silver is the analytical working set. The page needs a stable published snapshot, bounded reads, and indexes. Gold is that serving layer.
-
-**What happens if Save is clicked twice?**  
-The second upsert matches `userId:movieId` and `$setOnInsert` leaves the original timestamp and row in place.
-
----
-
-## 16. Evidence and source files
+## 13. Evidence and source files
 
 | Topic | File |
 | --- | --- |
