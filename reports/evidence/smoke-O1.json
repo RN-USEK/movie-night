@@ -1,0 +1,39 @@
+{
+  "profile": "smoke",
+  "story": "O1",
+  "inputs": {
+    "movieId": 1
+  },
+  "result": {
+    "movieId": 1,
+    "found": true,
+    "title": "Am\u00e9lie (2001)",
+    "releaseYear": 2001,
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "topTags": [
+      {
+        "tag": "paris",
+        "applications": 3
+      },
+      {
+        "tag": "caf\u00e9",
+        "applications": 2
+      },
+      {
+        "tag": "french",
+        "applications": 2
+      },
+      {
+        "tag": "cafe",
+        "applications": 1
+      },
+      {
+        "tag": "oscar",
+        "applications": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "explainVersion": "1",
+  "stages": [
+    {
+      "$cursor": {
+        "queryPlanner": {
+          "namespace": "movie_night_smoke.movies_index_benchmark",
+          "indexFilterSet": false,
+          "parsedQuery": {
+            "topTags.tag": {
+              "$eq": "paris"
+            }
+          },
+          "queryHash": "2ABE10C5",
+          "planCacheKey": "BFAD959F",
+          "optimizationTimeMillis": 0,
+          "maxIndexedOrSolutionsReached": false,
+          "maxIndexedAndSolutionsReached": false,
+          "maxScansToExplodeReached": false,
+          "winningPlan": {
+            "stage": "PROJECTION_SIMPLE",
+            "transformBy": {
+              "_id": 1,
+              "title": 1,
+              "topTags": 1
+            },
+            "inputStage": {
+              "stage": "FETCH",
+              "inputStage": {
+                "stage": "IXSCAN",
+                "keyPattern": {
+                  "topTags.tag": 1
+                },
+                "indexName": "candidate_o7",
+                "isMultiKey": true,
+                "multiKeyPaths": {
+                  "topTags.tag": [
+                    "topTags"
+                  ]
+                },
+                "isUnique": false,
+                "isSparse": false,
+                "isPartial": false,
+                "indexVersion": 2,
+                "direction": "forward",
+                "indexBounds": {
+                  "topTags.tag": [
+                    "[\"paris\", \"paris\"]"
+                  ]
+                }
+              }
+            }
+          },
+          "rejectedPlans": []
+        },
+        "executionStats": {
+          "executionSuccess": true,
+          "nReturned": 1,
+          "executionTimeMillis": 3,
+          "totalKeysExamined": 1,
+          "totalDocsExamined": 1,
+          "executionStages": {
+            "stage": "PROJECTION_SIMPLE",
+            "nReturned": 1,
+            "executionTimeMillisEstimate": 0,
+            "works": 2,
+            "advanced": 1,
+            "needTime": 0,
+            "needYield": 0,
+            "saveState": 1,
+            "restoreState": 1,
+            "isEOF": 1,
+            "transformBy": {
+              "_id": 1,
+              "title": 1,
+              "topTags": 1
+            },
+            "inputStage": {
+              "stage": "FETCH",
+              "nReturned": 1,
+              "executionTimeMillisEstimate": 0,
+              "works": 2,
+              "advanced": 1,
+              "needTime": 0,
+              "needYield": 0,
+              "saveState": 1,
+              "restoreState": 1,
+              "isEOF": 1,
+              "docsExamined": 1,
+              "alreadyHasObj": 0,
+              "inputStage": {
+                "stage": "IXSCAN",
+                "nReturned": 1,
+                "executionTimeMillisEstimate": 0,
+                "works": 2,
+                "advanced": 1,
+                "needTime": 0,
+                "needYield": 0,
+                "saveState": 1,
+                "restoreState": 1,
+                "isEOF": 1,
+                "keyPattern": {
+                  "topTags.tag": 1
+                },
+                "indexName": "candidate_o7",
+                "isMultiKey": true,
+                "multiKeyPaths": {
+                  "topTags.tag": [
+                    "topTags"
+                  ]
+                },
+                "isUnique": false,
+                "isSparse": false,
+                "isPartial": false,
+                "indexVersion": 2,
+                "direction": "forward",
+                "indexBounds": {
+                  "topTags.tag": [
+                    "[\"paris\", \"paris\"]"
+                  ]
+                },
+                "keysExamined": 1,
+                "seeks": 1,
+                "dupsTested": 1,
+                "dupsDropped": 0
+              }
+            }
+          }
+        }
+      },
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0
+    },
+    {
+      "$unwind": {
+        "path": "$topTags"
+      },
+      "nReturned": 5,
+      "executionTimeMillisEstimate": 0
+    },
+    {
+      "$match": {
+        "topTags.tag": {
+          "$eq": "paris"
+        }
+      },
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0
+    },
+    {
+      "$sort": {
+        "sortKey": {
+          "topTags.applications": -1,
+          "_id": 1
+        },
+        "limit": 20
+      },
+      "totalDataSizeSortedBytesEstimate": 510,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledDataStorageSize": 0,
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0
+    },
+    {
+      "$project": {
+        "_id": true,
+        "title": true,
+        "tag": "$topTags.tag",
+        "applications": "$topTags.applications"
+      },
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0
+    }
+  ],
+  "serverInfo": {
+    "host": "c91d5f4bd807",
+    "port": 27017,
+    "version": "7.0.45",
+    "gitVersion": "a52313e13ab55c9bddf7c3ff91dab286fa381796"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "forceClassicEngine"
+  },
+  "command": {
+    "aggregate": "movies_index_benchmark",
+    "pipeline": [
+      {
+        "$match": {
+          "topTags.tag": "paris"
+        }
+      },
+      {
+        "$unwind": "$topTags"
+      },
+      {
+        "$match": {
+          "topTags.tag": "paris"
+        }
+      },
+      {
+        "$sort": {
+          "topTags.applications": -1,
+          "_id": 1
+        }
+      },
+      {
+        "$limit": 20
+      },
+      {
+        "$project": {
+          "title": 1,
+          "tag": "$topTags.tag",
+          "applications": "$topTags.applications"
+        }
+      }
+    ],
+    "cursor": {},
+    "$db": "movie_night_smoke"
+  },
+  "ok": 1.0
+}

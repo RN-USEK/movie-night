@@ -1,0 +1,68 @@
+{
+  "profile": "course",
+  "story": "O3",
+  "inputs": {
+    "prefix": "toy story"
+  },
+  "result": {
+    "prefix": "toy story",
+    "normalizedPrefix": "toy story",
+    "pattern": "^toy story",
+    "items": [
+      {
+        "_id": 1,
+        "releaseYear": 1995,
+        "title": "Toy Story (1995)",
+        "titleSort": "toy story (1995)"
+      },
+      {
+        "_id": 3114,
+        "releaseYear": 1999,
+        "title": "Toy Story 2 (1999)",
+        "titleSort": "toy story 2 (1999)"
+      },
+      {
+        "_id": 78499,
+        "releaseYear": 2010,
+        "title": "Toy Story 3 (2010)",
+        "titleSort": "toy story 3 (2010)"
+      },
+      {
+        "_id": 201588,
+        "releaseYear": 2019,
+        "title": "Toy Story 4 (2019)",
+        "titleSort": "toy story 4 (2019)"
+      },
+      {
+        "_id": 106022,
+        "releaseYear": 2013,
+        "title": "Toy Story of Terror (2013)",
+        "titleSort": "toy story of terror (2013)"
+      },
+      {
+        "_id": 120474,
+        "releaseYear": 2014,
+        "title": "Toy Story That Time Forgot (2014)",
+        "titleSort": "toy story that time forgot (2014)"
+      },
+      {
+        "_id": 115875,
+        "releaseYear": 2011,
+        "title": "Toy Story Toons: Hawaiian Vacation (2011)",
+        "titleSort": "toy story toons: hawaiian vacation (2011)"
+      },
+      {
+        "_id": 120468,
+        "releaseYear": 2012,
+        "title": "Toy Story Toons: Partysaurus Rex (2012)",
+        "titleSort": "toy story toons: partysaurus rex (2012)"
+      },
+      {
+        "_id": 115879,
+        "releaseYear": 2011,
+        "title": "Toy Story Toons: Small Fry (2011)",
+        "titleSort": "toy story toons: small fry (2011)"
+      }
+    ]
+  }
+}

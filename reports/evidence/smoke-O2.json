@@ -1,0 +1,68 @@
+{
+  "profile": "smoke",
+  "story": "O2",
+  "inputs": {
+    "releaseDecade": 2000,
+    "minYear": 2001
+  },
+  "result": [
+    {
+      "_id": 1,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseYear": 2001,
+      "title": "Am\u00e9lie (2001)",
+      "titleSort": "am\u00e9lie (2001)",
+      "topTags": [
+        {
+          "tag": "paris",
+          "applications": 3
+        },
+        {
+          "tag": "caf\u00e9",
+          "applications": 2
+        },
+        {
+          "tag": "french",
+          "applications": 2
+        },
+        {
+          "tag": "cafe",
+          "applications": 1
+        },
+        {
+          "tag": "oscar",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 9,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseYear": 2005,
+      "title": "Popular Fallback (2005)",
+      "titleSort": "popular fallback (2005)",
+      "topTags": []
+    },
+    {
+      "_id": 20,
+      "genres": [
+        "Comedy"
+      ],
+      "releaseYear": 2004,
+      "title": "Whitespace Tag Movie (2004)",
+      "titleSort": "whitespace tag movie (2004)",
+      "topTags": [
+        {
+          "tag": "too much space",
+          "applications": 1
+        }
+      ]
+    }
+  ]
+}

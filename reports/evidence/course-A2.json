@@ -1,0 +1,84 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "questionId": "A2",
+  "method": "Spark SQL",
+  "question": "Which release decades draw the most engagement within each genre?",
+  "denominator": "Ratings joined to movies with a known release decade. The denominator for the whole cohort is 2594645 rating events. A rating counts once per genre.",
+  "answer": "Within Drama, the 1990s draw the most rating activity: 393974 ratings across 2019 movies, mean 3.662. 2816 ratings have no release decade and stay out of this ranking.",
+  "decision": "In the Drama row, feature more titles released in the 1990s.",
+  "rows": 245,
+  "sample": [
+    {
+      "genre": "Drama",
+      "releaseDecade": 1990,
+      "ratingCount": 393974,
+      "movieCount": 2019,
+      "meanRating": 3.6623952342032724
+    },
+    {
+      "genre": "Comedy",
+      "releaseDecade": 1990,
+      "ratingCount": 349961,
+      "movieCount": 1554,
+      "meanRating": 3.3891890810690333
+    },
+    {
+      "genre": "Drama",
+      "releaseDecade": 2000,
+      "ratingCount": 324087,
+      "movieCount": 3608,
+      "meanRating": 3.6449333049458943
+    },
+    {
+      "genre": "Thriller",
+      "releaseDecade": 1990,
+      "ratingCount": 274145,
+      "movieCount": 674,
+      "meanRating": 3.5107771434824637
+    },
+    {
+      "genre": "Action",
+      "releaseDecade": 1990,
+      "ratingCount": 245508,
+      "movieCount": 652,
+      "meanRating": 3.3489132737018754
+    },
+    {
+      "genre": "Comedy",
+      "releaseDecade": 2000,
+      "ratingCount": 245395,
+      "movieCount": 2481,
+      "meanRating": 3.362772265123576
+    },
+    {
+      "genre": "Action",
+      "releaseDecade": 2000,
+      "ratingCount": 235226,
+      "movieCount": 1039,
+      "meanRating": 3.4562505845442257
+    },
+    {
+      "genre": "Thriller",
+      "releaseDecade": 2000,
+      "ratingCount": 220126,
+      "movieCount": 1403,
+      "meanRating": 3.4931698209207456
+    },
+    {
+      "genre": "Adventure",
+      "releaseDecade": 2000,
+      "ratingCount": 196147,
+      "movieCount": 630,
+      "meanRating": 3.537239927197459
+    },
+    {
+      "genre": "Romance",
+      "releaseDecade": 1990,
+      "ratingCount": 184844,
+      "movieCount": 677,
+      "meanRating": 3.5008845296574407
+    }
+  ],
+  "ratingsMissingDecade": 2816
+}

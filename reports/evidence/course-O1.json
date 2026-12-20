@@ -1,0 +1,42 @@
+{
+  "profile": "course",
+  "story": "O1",
+  "inputs": {
+    "movieId": 1
+  },
+  "result": {
+    "movieId": 1,
+    "found": true,
+    "title": "Toy Story (1995)",
+    "releaseYear": 1995,
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Fantasy"
+    ],
+    "topTags": [
+      {
+        "tag": "pixar",
+        "applications": 131
+      },
+      {
+        "tag": "animation",
+        "applications": 78
+      },
+      {
+        "tag": "disney",
+        "applications": 57
+      },
+      {
+        "tag": "funny",
+        "applications": 50
+      },
+      {
+        "tag": "tom hanks",
+        "applications": 48
+      }
+    ]
+  }
+}

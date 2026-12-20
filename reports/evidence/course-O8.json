@@ -1,0 +1,23 @@
+{
+  "profile": "course",
+  "story": "O8",
+  "inputs": {
+    "userId": 58481,
+    "movieId": 3,
+    "source": "user"
+  },
+  "result": {
+    "created": true,
+    "repeatCreated": false,
+    "addedAtUnchanged": true,
+    "rowCountUnchanged": true,
+    "entry": {
+      "_id": "58481:3",
+      "userId": 58481,
+      "movieId": 3,
+      "title": "Grumpier Old Men (1995)",
+      "addedAt": "2026-11-10T07:28:15+00:00",
+      "source": "user"
+    }
+  }
+}

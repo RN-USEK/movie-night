@@ -1,0 +1,44 @@
+{
+  "profile": "course",
+  "database": "movie_night",
+  "loadedAt": "2026-12-18T15:49:37.355947+00:00",
+  "python": "3.11.9",
+  "pymongo": "4.19.0",
+  "checksums": {
+    "links.csv": "8f033867bcb4e6be8792b21468b4fa6e",
+    "movies.csv": "0df90835c19151f9d819d0822e190797",
+    "ratings.csv": "cf12b74f9ad4b94a011f079e26d4270a",
+    "tags.csv": "963bf4fa4de6b8901868fddd3eb54567"
+  },
+  "cohort": {
+    "rule": "SHA-256(\"movie-night-v1:\" + decimal user id), tie-break numeric user id",
+    "cohortSize": 16000,
+    "distinctValidUsers": 200948,
+    "loadedProfiles": 16000,
+    "firstUserId": 67682,
+    "lastUserId": 127259
+  },
+  "counts": {
+    "movies": 87585,
+    "user_profiles": 16000,
+    "watchlist": 0,
+    "moviesPlusProfiles": 103585
+  },
+  "removedStale": {
+    "movies": 0,
+    "user_profiles": 0
+  },
+  "movies": {
+    "source_rows": 87585,
+    "missing_release_year": 617,
+    "missing_genres": 7080
+  },
+  "tags": {
+    "source_rows": 2000072,
+    "counted_applications": 2000066,
+    "blank_tag": 6
+  },
+  "ratingsScan": {
+    "source_rows": 32000204
+  }
+}

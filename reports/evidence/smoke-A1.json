@@ -1,0 +1,72 @@
+{
+  "profile": "smoke",
+  "runId": "20261218T153042Z",
+  "questionId": "A1",
+  "method": "DataFrame",
+  "question": "Which titles combine high rating volume and strong ratings and could anchor the homepage?",
+  "denominator": "All 9 clean cohort ratings. Adjusted rating uses a prior of 50 toward the cohort mean of 3.889.",
+  "answer": "Am\u00e9lie (2001) has the most ratings (4 ratings). Among the most-rated titles, Cold Item (2015) has the strongest adjusted rating, 3.911 from 1 rating and a mean of 5.000.",
+  "decision": "Anchor the homepage on Cold Item (2015).",
+  "rows": 5,
+  "sample": [
+    {
+      "movieId": 8,
+      "title": "Cold Item (2015)",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "releaseDecade": 2010,
+      "ratingCount": 1,
+      "meanRating": 5.0,
+      "adjustedRating": 3.910675381263616
+    },
+    {
+      "movieId": 3,
+      "title": "Multi Genre (1999)",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "releaseDecade": 1990,
+      "ratingCount": 1,
+      "meanRating": 4.5,
+      "adjustedRating": 3.9008714596949887
+    },
+    {
+      "movieId": 9,
+      "title": "Popular Fallback (2005)",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDecade": 2000,
+      "ratingCount": 2,
+      "meanRating": 3.75,
+      "adjustedRating": 3.883547008547008
+    },
+    {
+      "movieId": 1,
+      "title": "Am\u00e9lie (2001)",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseDecade": 2000,
+      "ratingCount": 4,
+      "meanRating": 3.75,
+      "adjustedRating": 3.878600823045267
+    },
+    {
+      "movieId": 10,
+      "title": "Unseen One (2011)",
+      "genres": [
+        "Comedy"
+      ],
+      "releaseDecade": 2010,
+      "ratingCount": 1,
+      "meanRating": 3.0,
+      "adjustedRating": 3.8714596949891065
+    }
+  ]
+}

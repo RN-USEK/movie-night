@@ -1,0 +1,77 @@
+{
+  "profile": "smoke",
+  "runId": "20261218T153042Z",
+  "questionId": "A2",
+  "method": "Spark SQL",
+  "question": "Which release decades draw the most engagement within each genre?",
+  "denominator": "Ratings joined to movies with a known release decade. The denominator for the whole cohort is 9 rating events. A rating counts once per genre.",
+  "answer": "Within Comedy, the 2000s draw the most rating activity: 4 ratings across 1 movie, mean 3.750. 0 ratings have no release decade and stay out of this ranking.",
+  "decision": "In the Comedy row, feature more titles released in the 2000s.",
+  "rows": 9,
+  "sample": [
+    {
+      "genre": "Comedy",
+      "releaseDecade": 2000,
+      "ratingCount": 4,
+      "movieCount": 1,
+      "meanRating": 3.75
+    },
+    {
+      "genre": "Romance",
+      "releaseDecade": 2000,
+      "ratingCount": 4,
+      "movieCount": 1,
+      "meanRating": 3.75
+    },
+    {
+      "genre": "Action",
+      "releaseDecade": 2000,
+      "ratingCount": 2,
+      "movieCount": 1,
+      "meanRating": 3.75
+    },
+    {
+      "genre": "Adventure",
+      "releaseDecade": 2000,
+      "ratingCount": 2,
+      "movieCount": 1,
+      "meanRating": 3.75
+    },
+    {
+      "genre": "Action",
+      "releaseDecade": 1990,
+      "ratingCount": 1,
+      "movieCount": 1,
+      "meanRating": 4.5
+    },
+    {
+      "genre": "Comedy",
+      "releaseDecade": 2010,
+      "ratingCount": 1,
+      "movieCount": 1,
+      "meanRating": 3.0
+    },
+    {
+      "genre": "Drama",
+      "releaseDecade": 2010,
+      "ratingCount": 1,
+      "movieCount": 1,
+      "meanRating": 5.0
+    },
+    {
+      "genre": "Mystery",
+      "releaseDecade": 2010,
+      "ratingCount": 1,
+      "movieCount": 1,
+      "meanRating": 5.0
+    },
+    {
+      "genre": "Sci-Fi",
+      "releaseDecade": 1990,
+      "ratingCount": 1,
+      "movieCount": 1,
+      "meanRating": 4.5
+    }
+  ],
+  "ratingsMissingDecade": 0
+}

@@ -1,0 +1,92 @@
+{
+  "profile": "course",
+  "story": "O6",
+  "inputs": {
+    "releaseDecade": 1990
+  },
+  "result": {
+    "releaseDecade": 1990,
+    "movieCount": 8215,
+    "missingGenreCount": 731,
+    "genreAssignmentCount": 14408,
+    "genreCountLabel": "A movie is counted once for each of its genres. The genre counts can add up to more than the number of movies.",
+    "genreBreakdown": [
+      {
+        "movieCount": 3445,
+        "genre": "Drama"
+      },
+      {
+        "movieCount": 2359,
+        "genre": "Comedy"
+      },
+      {
+        "movieCount": 1239,
+        "genre": "Action"
+      },
+      {
+        "movieCount": 1233,
+        "genre": "Thriller"
+      },
+      {
+        "movieCount": 1041,
+        "genre": "Romance"
+      },
+      {
+        "movieCount": 758,
+        "genre": "Crime"
+      },
+      {
+        "movieCount": 639,
+        "genre": "Horror"
+      },
+      {
+        "movieCount": 570,
+        "genre": "Sci-Fi"
+      },
+      {
+        "movieCount": 564,
+        "genre": "Adventure"
+      },
+      {
+        "movieCount": 542,
+        "genre": "Documentary"
+      },
+      {
+        "movieCount": 532,
+        "genre": "Children"
+      },
+      {
+        "movieCount": 427,
+        "genre": "Fantasy"
+      },
+      {
+        "movieCount": 365,
+        "genre": "Animation"
+      },
+      {
+        "movieCount": 312,
+        "genre": "Mystery"
+      },
+      {
+        "movieCount": 174,
+        "genre": "War"
+      },
+      {
+        "movieCount": 86,
+        "genre": "Western"
+      },
+      {
+        "movieCount": 83,
+        "genre": "Musical"
+      },
+      {
+        "movieCount": 20,
+        "genre": "IMAX"
+      },
+      {
+        "movieCount": 19,
+        "genre": "Film-Noir"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1060 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "cutoff": "2020-01-01T00:00:00Z",
+  "settings": {
+    "seed": 610,
+    "rank": 16,
+    "regParam": 0.1,
+    "maxIter": 8,
+    "implicitPrefs": false,
+    "ratingScale": "raw half-star ratings, no rescaling"
+  },
+  "split": {
+    "trainRows": 2232833,
+    "testRowsBeforeExclusion": 361812,
+    "excludedPairsSeenInTraining": 0,
+    "testRows": 361812,
+    "trainUsers": 14314,
+    "trainItems": 28698,
+    "testUsers": 2324,
+    "testItems": 24979,
+    "trainPartitions": {
+      "partitions": 32,
+      "nonempty": 32
+    },
+    "testPartitions": {
+      "partitions": 32,
+      "nonempty": 32
+    }
+  },
+  "coverage": {
+    "warmRows": 53718,
+    "unknownUserRows": 293992,
+    "unknownItemRows": 32180,
+    "predictionCoverage": 0.14846937083347153,
+    "testUserOverlap": 0.27452667814113596,
+    "testItemOverlap": 0.6406981864766403
+  },
+  "rmse": {
+    "warmAls": 0.844616518988224,
+    "warmBaseline": 0.9781387564713763,
+    "warmRows": 53718,
+    "fullAlsWithMeanFill": 0.9999017244763136,
+    "fullBaseline": 1.017810243122311,
+    "fullRows": 361812,
+    "trainingMean": 3.5370764405578026
+  },
+  "answer": "On the same 53,718 warm test rows, ALS RMSE is 0.8446 and the training-mean baseline is 0.9781, so ALS is lower on that shared set. On all 361,812 held-out rows, with the training mean filling cold predictions, ALS RMSE is 0.9999 and the baseline is 1.0178.",
+  "serving": {
+    "cohortSize": 200,
+    "minRatings": 5,
+    "users": [
+      {
+        "userId": 67682,
+        "sampleRank": 1,
+        "method": "mixed"
+      },
+      {
+        "userId": 25909,
+        "sampleRank": 2,
+        "method": "mixed"
+      },
+      {
+        "userId": 58481,
+        "sampleRank": 3,
+        "method": "mixed"
+      },
+      {
+        "userId": 114253,
+        "sampleRank": 4,
+        "method": "mixed"
+      },
+      {
+        "userId": 45244,
+        "sampleRank": 5,
+        "method": "mixed"
+      },
+      {
+        "userId": 31184,
+        "sampleRank": 6,
+        "method": "mixed"
+      },
+      {
+        "userId": 104782,
+        "sampleRank": 7,
+        "method": "mixed"
+      },
+      {
+        "userId": 83619,
+        "sampleRank": 8,
+        "method": "mixed"
+      },
+      {
+        "userId": 119425,
+        "sampleRank": 9,
+        "method": "mixed"
+      },
+      {
+        "userId": 113027,
+        "sampleRank": 10,
+        "method": "mixed"
+      },
+      {
+        "userId": 200072,
+        "sampleRank": 11,
+        "method": "mixed"
+      },
+      {
+        "userId": 82982,
+        "sampleRank": 12,
+        "method": "mixed"
+      },
+      {
+        "userId": 79613,
+        "sampleRank": 13,
+        "method": "mixed"
+      },
+      {
+        "userId": 30489,
+        "sampleRank": 14,
+        "method": "mixed"
+      },
+      {
+        "userId": 28147,
+        "sampleRank": 15,
+        "method": "mixed"
+      },
+      {
+        "userId": 51147,
+        "sampleRank": 16,
+        "method": "mixed"
+      },
+      {
+        "userId": 200406,
+        "sampleRank": 17,
+        "method": "mixed"
+      },
+      {
+        "userId": 119053,
+        "sampleRank": 18,
+        "method": "mixed"
+      },
+      {
+        "userId": 32888,
+        "sampleRank": 19,
+        "method": "mixed"
+      },
+      {
+        "userId": 81153,
+        "sampleRank": 20,
+        "method": "mixed"
+      },
+      {
+        "userId": 155562,
+        "sampleRank": 21,
+        "method": "mixed"
+      },
+      {
+        "userId": 118535,
+        "sampleRank": 22,
+        "method": "mixed"
+      },
+      {
+        "userId": 45714,
+        "sampleRank": 23,
+        "method": "mixed"
+      },
+      {
+        "userId": 24947,
+        "sampleRank": 24,
+        "method": "mixed"
+      },
+      {
+        "userId": 129056,
+        "sampleRank": 25,
+        "method": "mixed"
+      },
+      {
+        "userId": 38634,
+        "sampleRank": 26,
+        "method": "mixed"
+      },
+      {
+        "userId": 157716,
+        "sampleRank": 27,
+        "method": "mixed"
+      },
+      {
+        "userId": 122569,
+        "sampleRank": 28,
+        "method": "mixed"
+      },
+      {
+        "userId": 4158,
+        "sampleRank": 29,
+        "method": "mixed"
+      },
+      {
+        "userId": 35510,
+        "sampleRank": 30,
+        "method": "mixed"
+      },
+      {
+        "userId": 191851,
+        "sampleRank": 31,
+        "method": "mixed"
+      },
+      {
+        "userId": 167681,
+        "sampleRank": 32,
+        "method": "mixed"
+      },
+      {
+        "userId": 194485,
+        "sampleRank": 33,
+        "method": "mixed"
+      },
+      {
+        "userId": 159626,
+        "sampleRank": 34,
+        "method": "mixed"
+      },
+      {
+        "userId": 69310,
+        "sampleRank": 35,
+        "method": "mixed"
+      },
+      {
+        "userId": 133304,
+        "sampleRank": 36,
+        "method": "mixed"
+      },
+      {
+        "userId": 118899,
+        "sampleRank": 37,
+        "method": "mixed"
+      },
+      {
+        "userId": 143965,
+        "sampleRank": 38,
+        "method": "mixed"
+      },
+      {
+        "userId": 50703,
+        "sampleRank": 39,
+        "method": "mixed"
+      },
+      {
+        "userId": 45470,
+        "sampleRank": 40,
+        "method": "mixed"
+      },
+      {
+        "userId": 120108,
+        "sampleRank": 41,
+        "method": "mixed"
+      },
+      {
+        "userId": 9694,
+        "sampleRank": 42,
+        "method": "mixed"
+      },
+      {
+        "userId": 90523,
+        "sampleRank": 43,
+        "method": "mixed"
+      },
+      {
+        "userId": 126364,
+        "sampleRank": 44,
+        "method": "mixed"
+      },
+      {
+        "userId": 180987,
+        "sampleRank": 45,
+        "method": "mixed"
+      },
+      {
+        "userId": 13906,
+        "sampleRank": 46,
+        "method": "mixed"
+      },
+      {
+        "userId": 96534,
+        "sampleRank": 47,
+        "method": "mixed"
+      },
+      {
+        "userId": 160015,
+        "sampleRank": 48,
+        "method": "mixed"
+      },
+      {
+        "userId": 167579,
+        "sampleRank": 49,
+        "method": "mixed"
+      },
+      {
+        "userId": 142417,
+        "sampleRank": 50,
+        "method": "mixed"
+      },
+      {
+        "userId": 76324,
+        "sampleRank": 51,
+        "method": "mixed"
+      },
+      {
+        "userId": 113528,
+        "sampleRank": 52,
+        "method": "mixed"
+      },
+      {
+        "userId": 48064,
+        "sampleRank": 53,
+        "method": "mixed"
+      },
+      {
+        "userId": 136237,
+        "sampleRank": 54,
+        "method": "mixed"
+      },
+      {
+        "userId": 178952,
+        "sampleRank": 55,
+        "method": "mixed"
+      },
+      {
+        "userId": 39622,
+        "sampleRank": 56,
+        "method": "mixed"
+      },
+      {
+        "userId": 91600,
+        "sampleRank": 57,
+        "method": "mixed"
+      },
+      {
+        "userId": 19398,
+        "sampleRank": 58,
+        "method": "mixed"
+      },
+      {
+        "userId": 75744,
+        "sampleRank": 59,
+        "method": "mixed"
+      },
+      {
+        "userId": 159245,
+        "sampleRank": 60,
+        "method": "mixed"
+      },
+      {
+        "userId": 77326,
+        "sampleRank": 61,
+        "method": "mixed"
+      },
+      {
+        "userId": 169437,
+        "sampleRank": 62,
+        "method": "mixed"
+      },
+      {
+        "userId": 126564,
+        "sampleRank": 63,
+        "method": "mixed"
+      },
+      {
+        "userId": 49018,
+        "sampleRank": 64,
+        "method": "mixed"
+      },
+      {
+        "userId": 119149,
+        "sampleRank": 65,
+        "method": "mixed"
+      },
+      {
+        "userId": 91361,
+        "sampleRank": 66,
+        "method": "mixed"
+      },
+      {
+        "userId": 26687,
+        "sampleRank": 67,
+        "method": "mixed"
+      },
+      {
+        "userId": 41899,
+        "sampleRank": 68,
+        "method": "mixed"
+      },
+      {
+        "userId": 51446,
+        "sampleRank": 69,
+        "method": "mixed"
+      },
+      {
+        "userId": 56478,
+        "sampleRank": 70,
+        "method": "mixed"
+      },
+      {
+        "userId": 185386,
+        "sampleRank": 71,
+        "method": "mixed"
+      },
+      {
+        "userId": 21552,
+        "sampleRank": 72,
+        "method": "mixed"
+      },
+      {
+        "userId": 64138,
+        "sampleRank": 73,
+        "method": "mixed"
+      },
+      {
+        "userId": 105264,
+        "sampleRank": 74,
+        "method": "mixed"
+      },
+      {
+        "userId": 174718,
+        "sampleRank": 75,
+        "method": "mixed"
+      },
+      {
+        "userId": 13152,
+        "sampleRank": 76,
+        "method": "mixed"
+      },
+      {
+        "userId": 83258,
+        "sampleRank": 77,
+        "method": "mixed"
+      },
+      {
+        "userId": 192453,
+        "sampleRank": 78,
+        "method": "mixed"
+      },
+      {
+        "userId": 68205,
+        "sampleRank": 79,
+        "method": "mixed"
+      },
+      {
+        "userId": 67563,
+        "sampleRank": 80,
+        "method": "mixed"
+      },
+      {
+        "userId": 3002,
+        "sampleRank": 81,
+        "method": "mixed"
+      },
+      {
+        "userId": 1934,
+        "sampleRank": 82,
+        "method": "mixed"
+      },
+      {
+        "userId": 108497,
+        "sampleRank": 83,
+        "method": "mixed"
+      },
+      {
+        "userId": 47614,
+        "sampleRank": 84,
+        "method": "mixed"
+      },
+      {
+        "userId": 75983,
+        "sampleRank": 85,
+        "method": "mixed"
+      },
+      {
+        "userId": 135213,
+        "sampleRank": 86,
+        "method": "mixed"
+      },
+      {
+        "userId": 145356,
+        "sampleRank": 87,
+        "method": "mixed"
+      },
+      {
+        "userId": 88345,
+        "sampleRank": 88,
+        "method": "mixed"
+      },
+      {
+        "userId": 58612,
+        "sampleRank": 89,
+        "method": "mixed"
+      },
+      {
+        "userId": 97657,
+        "sampleRank": 90,
+        "method": "mixed"
+      },
+      {
+        "userId": 23158,
+        "sampleRank": 91,
+        "method": "mixed"
+      },
+      {
+        "userId": 106352,
+        "sampleRank": 92,
+        "method": "mixed"
+      },
+      {
+        "userId": 20623,
+        "sampleRank": 93,
+        "method": "mixed"
+      },
+      {
+        "userId": 31838,
+        "sampleRank": 94,
+        "method": "mixed"
+      },
+      {
+        "userId": 192498,
+        "sampleRank": 95,
+        "method": "mixed"
+      },
+      {
+        "userId": 136559,
+        "sampleRank": 96,
+        "method": "mixed"
+      },
+      {
+        "userId": 118455,
+        "sampleRank": 97,
+        "method": "mixed"
+      },
+      {
+        "userId": 67381,
+        "sampleRank": 98,
+        "method": "mixed"
+      },
+      {
+        "userId": 94112,
+        "sampleRank": 99,
+        "method": "mixed"
+      },
+      {
+        "userId": 128240,
+        "sampleRank": 100,
+        "method": "mixed"
+      },
+      {
+        "userId": 156891,
+        "sampleRank": 101,
+        "method": "mixed"
+      },
+      {
+        "userId": 25963,
+        "sampleRank": 102,
+        "method": "mixed"
+      },
+      {
+        "userId": 17346,
+        "sampleRank": 103,
+        "method": "mixed"
+      },
+      {
+        "userId": 114975,
+        "sampleRank": 104,
+        "method": "mixed"
+      },
+      {
+        "userId": 23903,
+        "sampleRank": 105,
+        "method": "mixed"
+      },
+      {
+        "userId": 136556,
+        "sampleRank": 106,
+        "method": "mixed"
+      },
+      {
+        "userId": 192604,
+        "sampleRank": 107,
+        "method": "mixed"
+      },
+      {
+        "userId": 46269,
+        "sampleRank": 108,
+        "method": "mixed"
+      },
+      {
+        "userId": 130130,
+        "sampleRank": 109,
+        "method": "mixed"
+      },
+      {
+        "userId": 119298,
+        "sampleRank": 110,
+        "method": "mixed"
+      },
+      {
+        "userId": 6142,
+        "sampleRank": 111,
+        "method": "mixed"
+      },
+      {
+        "userId": 41100,
+        "sampleRank": 112,
+        "method": "mixed"
+      },
+      {
+        "userId": 44725,
+        "sampleRank": 113,
+        "method": "mixed"
+      },
+      {
+        "userId": 144071,
+        "sampleRank": 114,
+        "method": "mixed"
+      },
+      {
+        "userId": 59595,
+        "sampleRank": 115,
+        "method": "mixed"
+      },
+      {
+        "userId": 159904,
+        "sampleRank": 116,
+        "method": "mixed"
+      },
+      {
+        "userId": 49997,
+        "sampleRank": 117,
+        "method": "mixed"
+      },
+      {
+        "userId": 12769,
+        "sampleRank": 118,
+        "method": "mixed"
+      },
+      {
+        "userId": 98402,
+        "sampleRank": 119,
+        "method": "mixed"
+      },
+      {
+        "userId": 68211,
+        "sampleRank": 120,
+        "method": "mixed"
+      },
+      {
+        "userId": 44634,
+        "sampleRank": 121,
+        "method": "mixed"
+      },
+      {
+        "userId": 26513,
+        "sampleRank": 122,
+        "method": "mixed"
+      },
+      {
+        "userId": 173778,
+        "sampleRank": 123,
+        "method": "mixed"
+      },
+      {
+        "userId": 57778,
+        "sampleRank": 124,
+        "method": "mixed"
+      },
+      {
+        "userId": 37213,
+        "sampleRank": 125,
+        "method": "mixed"
+      },
+      {
+        "userId": 4629,
+        "sampleRank": 126,
+        "method": "mixed"
+      },
+      {
+        "userId": 137283,
+        "sampleRank": 127,
+        "method": "mixed"
+      },
+      {
+        "userId": 24166,
+        "sampleRank": 128,
+        "method": "mixed"
+      },
+      {
+        "userId": 145195,
+        "sampleRank": 129,
+        "method": "mixed"
+      },
+      {
+        "userId": 48508,
+        "sampleRank": 130,
+        "method": "mixed"
+      },
+      {
+        "userId": 126132,
+        "sampleRank": 131,
+        "method": "mixed"
+      },
+      {
+        "userId": 67078,
+        "sampleRank": 132,
+        "method": "mixed"
+      },
+      {
+        "userId": 43711,
+        "sampleRank": 133,
+        "method": "mixed"
+      },
+      {
+        "userId": 9986,
+        "sampleRank": 134,
+        "method": "mixed"
+      },
+      {
+        "userId": 118463,
+        "sampleRank": 135,
+        "method": "mixed"
+      },
+      {
+        "userId": 191816,
+        "sampleRank": 136,
+        "method": "mixed"
+      },
+      {
+        "userId": 120320,
+        "sampleRank": 137,
+        "method": "mixed"
+      },
+      {
+        "userId": 94250,
+        "sampleRank": 138,
+        "method": "mixed"
+      },
+      {
+        "userId": 63825,
+        "sampleRank": 139,
+        "method": "mixed"
+      },
+      {
+        "userId": 153146,
+        "sampleRank": 140,
+        "method": "mixed"
+      },
+      {
+        "userId": 144286,
+        "sampleRank": 141,
+        "method": "mixed"
+      },
+      {
+        "userId": 175759,
+        "sampleRank": 142,
+        "method": "mixed"
+      },
+      {
+        "userId": 74594,
+        "sampleRank": 143,
+        "method": "mixed"
+      },
+      {
+        "userId": 114405,
+        "sampleRank": 144,
+        "method": "mixed"
+      },
+      {
+        "userId": 68079,
+        "sampleRank": 145,
+        "method": "mixed"
+      },
+      {
+        "userId": 162399,
+        "sampleRank": 146,
+        "method": "mixed"
+      },
+      {
+        "userId": 77660,
+        "sampleRank": 147,
+        "method": "mixed"
+      },
+      {
+        "userId": 59486,
+        "sampleRank": 148,
+        "method": "mixed"
+      },
+      {
+        "userId": 121142,
+        "sampleRank": 149,
+        "method": "mixed"
+      },
+      {
+        "userId": 130009,
+        "sampleRank": 150,
+        "method": "mixed"
+      },
+      {
+        "userId": 128774,
+        "sampleRank": 151,
+        "method": "mixed"
+      },
+      {
+        "userId": 142049,
+        "sampleRank": 152,
+        "method": "mixed"
+      },
+      {
+        "userId": 14830,
+        "sampleRank": 153,
+        "method": "mixed"
+      },
+      {
+        "userId": 13655,
+        "sampleRank": 154,
+        "method": "mixed"
+      },
+      {
+        "userId": 64877,
+        "sampleRank": 155,
+        "method": "mixed"
+      },
+      {
+        "userId": 84196,
+        "sampleRank": 156,
+        "method": "mixed"
+      },
+      {
+        "userId": 46238,
+        "sampleRank": 157,
+        "method": "mixed"
+      },
+      {
+        "userId": 15199,
+        "sampleRank": 158,
+        "method": "mixed"
+      },
+      {
+        "userId": 99114,
+        "sampleRank": 159,
+        "method": "mixed"
+      },
+      {
+        "userId": 97361,
+        "sampleRank": 160,
+        "method": "mixed"
+      },
+      {
+        "userId": 36388,
+        "sampleRank": 161,
+        "method": "mixed"
+      },
+      {
+        "userId": 137664,
+        "sampleRank": 162,
+        "method": "mixed"
+      },
+      {
+        "userId": 96732,
+        "sampleRank": 163,
+        "method": "mixed"
+      },
+      {
+        "userId": 129008,
+        "sampleRank": 164,
+        "method": "mixed"
+      },
+      {
+        "userId": 93346,
+        "sampleRank": 165,
+        "method": "mixed"
+      },
+      {
+        "userId": 160087,
+        "sampleRank": 166,
+        "method": "mixed"
+      },
+      {
+        "userId": 28036,
+        "sampleRank": 167,
+        "method": "mixed"
+      },
+      {
+        "userId": 196385,
+        "sampleRank": 168,
+        "method": "mixed"
+      },
+      {
+        "userId": 127732,
+        "sampleRank": 169,
+        "method": "mixed"
+      },
+      {
+        "userId": 92809,
+        "sampleRank": 170,
+        "method": "mixed"
+      },
+      {
+        "userId": 96648,
+        "sampleRank": 171,
+        "method": "mixed"
+      },
+      {
+        "userId": 67660,
+        "sampleRank": 172,
+        "method": "mixed"
+      },
+      {
+        "userId": 110255,
+        "sampleRank": 173,
+        "method": "mixed"
+      },
+      {
+        "userId": 46625,
+        "sampleRank": 174,
+        "method": "mixed"
+      },
+      {
+        "userId": 71514,
+        "sampleRank": 175,
+        "method": "mixed"
+      },
+      {
+        "userId": 29033,
+        "sampleRank": 176,
+        "method": "mixed"
+      },
+      {
+        "userId": 65512,
+        "sampleRank": 177,
+        "method": "mixed"
+      },
+      {
+        "userId": 36089,
+        "sampleRank": 178,
+        "method": "mixed"
+      },
+      {
+        "userId": 121589,
+        "sampleRank": 179,
+        "method": "mixed"
+      },
+      {
+        "userId": 42764,
+        "sampleRank": 180,
+        "method": "mixed"
+      },
+      {
+        "userId": 60033,
+        "sampleRank": 181,
+        "method": "mixed"
+      },
+      {
+        "userId": 75718,
+        "sampleRank": 182,
+        "method": "mixed"
+      },
+      {
+        "userId": 54878,
+        "sampleRank": 183,
+        "method": "mixed"
+      },
+      {
+        "userId": 38668,
+        "sampleRank": 184,
+        "method": "mixed"
+      },
+      {
+        "userId": 149367,
+        "sampleRank": 185,
+        "method": "mixed"
+      },
+      {
+        "userId": 120300,
+        "sampleRank": 186,
+        "method": "mixed"
+      },
+      {
+        "userId": 107150,
+        "sampleRank": 187,
+        "method": "mixed"
+      },
+      {
+        "userId": 9327,
+        "sampleRank": 188,
+        "method": "mixed"
+      },
+      {
+        "userId": 172368,
+        "sampleRank": 189,
+        "method": "mixed"
+      },
+      {
+        "userId": 97255,
+        "sampleRank": 190,
+        "method": "mixed"
+      },
+      {
+        "userId": 184965,
+        "sampleRank": 191,
+        "method": "mixed"
+      },
+      {
+        "userId": 65918,
+        "sampleRank": 192,
+        "method": "mixed"
+      },
+      {
+        "userId": 105876,
+        "sampleRank": 193,
+        "method": "mixed"
+      },
+      {
+        "userId": 131920,
+        "sampleRank": 194,
+        "method": "mixed"
+      },
+      {
+        "userId": 172061,
+        "sampleRank": 195,
+        "method": "mixed"
+      },
+      {
+        "userId": 127804,
+        "sampleRank": 196,
+        "method": "mixed"
+      },
+      {
+        "userId": 166019,
+        "sampleRank": 197,
+        "method": "mixed"
+      },
+      {
+        "userId": 80822,
+        "sampleRank": 198,
+        "method": "mixed"
+      },
+      {
+        "userId": 1804,
+        "sampleRank": 199,
+        "method": "mixed"
+      },
+      {
+        "userId": 28541,
+        "sampleRank": 200,
+        "method": "mixed"
+      }
+    ],
+    "candidatesRequested": 50,
+    "listSize": 108,
+    "published": 200,
+    "refitOn": "all silver ratings after the held-out evaluation",
+    "modelPath": "C:\\Users\\rox\\Documents\\Big Data\\data\\models\\course\\20261218T155006Z\\als"
+  }
+}

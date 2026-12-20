@@ -1,0 +1,93 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "questionId": "A4",
+  "method": "Spark SQL",
+  "question": "Which well-rated titles with modest activity deserve a hidden-gems row?",
+  "denominator": "Titles with 50 to 499 cohort ratings. Ties break toward the smaller movie id. The score uses all 2594645 rating events.",
+  "answer": "In Documentary, Planet Earth (2006) leads the hidden-gem list with an adjusted rating of 4.312 on 244 ratings.",
+  "decision": "Add a hidden-gems row for Documentary and rank it by adjusted rating inside the 50\u2013499 rating window.",
+  "rows": 190,
+  "sample": [
+    {
+      "genre": "Action",
+      "movieId": 170705,
+      "title": "Band of Brothers (2001)",
+      "adjustedRating": 4.274601863653018,
+      "ratingCount": 228,
+      "rank": 1
+    },
+    {
+      "genre": "Action",
+      "movieId": 3030,
+      "title": "Yojimbo (1961)",
+      "adjustedRating": 4.12418190855685,
+      "ratingCount": 452,
+      "rank": 2
+    },
+    {
+      "genre": "Action",
+      "movieId": 1224,
+      "title": "Henry V (1989)",
+      "adjustedRating": 4.051439905620583,
+      "ratingCount": 394,
+      "rank": 3
+    },
+    {
+      "genre": "Action",
+      "movieId": 286897,
+      "title": "Spider-Man: Across the Spider-Verse (2023)",
+      "adjustedRating": 4.036570671887254,
+      "ratingCount": 96,
+      "rank": 4
+    },
+    {
+      "genre": "Action",
+      "movieId": 5782,
+      "title": "Professional, The (Le professionnel) (1981)",
+      "adjustedRating": 4.004096476827481,
+      "ratingCount": 399,
+      "rank": 5
+    },
+    {
+      "genre": "Action",
+      "movieId": 270698,
+      "title": "Everything Everywhere All at Once (2022)",
+      "adjustedRating": 3.970552290489549,
+      "ratingCount": 329,
+      "rank": 6
+    },
+    {
+      "genre": "Action",
+      "movieId": 1927,
+      "title": "All Quiet on the Western Front (1930)",
+      "adjustedRating": 3.963407600313243,
+      "ratingCount": 255,
+      "rank": 7
+    },
+    {
+      "genre": "Action",
+      "movieId": 228099,
+      "title": "Firefly (2002)",
+      "adjustedRating": 3.910302446888762,
+      "ratingCount": 80,
+      "rank": 8
+    },
+    {
+      "genre": "Action",
+      "movieId": 55721,
+      "title": "Elite Squad (Tropa de Elite) (2007)",
+      "adjustedRating": 3.9067811369847534,
+      "ratingCount": 177,
+      "rank": 9
+    },
+    {
+      "genre": "Action",
+      "movieId": 254726,
+      "title": "Dune (2021)",
+      "adjustedRating": 3.9057188269217935,
+      "ratingCount": 429,
+      "rank": 10
+    }
+  ]
+}

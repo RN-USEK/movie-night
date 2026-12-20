@@ -1,0 +1,6 @@
+pyspark==4.0.5
+py4j==0.10.9.9
+pymongo==4.19.0
+dnspython==2.9.2
+streamlit==1.67.0
+plotly==7.1.0

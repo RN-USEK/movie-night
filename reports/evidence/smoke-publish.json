@@ -1,0 +1,37 @@
+{
+  "profile": "smoke",
+  "database": "movie_night_smoke",
+  "runId": "20261218T153042Z",
+  "previousRunId": "20261218T153042Z",
+  "ratingEvents": 9,
+  "cohortMean": 3.889,
+  "counts": {
+    "gold_movie_scores": 5,
+    "gold_genre_decade": 9,
+    "gold_genre_monthly": 28,
+    "gold_divisive": 2,
+    "gold_collection_tags": 21
+  },
+  "indexes": {
+    "gold_movie_scores": [
+      "gold_scores_volume",
+      "gold_scores_gems"
+    ],
+    "gold_genre_decade": [
+      "gold_decade_genre"
+    ],
+    "gold_genre_monthly": [
+      "gold_monthly_genre"
+    ],
+    "gold_for_you": [
+      "gold_for_you_user"
+    ],
+    "gold_divisive": [
+      "gold_divisive_rank"
+    ],
+    "gold_collection_tags": [
+      "gold_tags_genre"
+    ],
+    "pipeline_state": []
+  }
+}

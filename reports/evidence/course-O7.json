@@ -1,0 +1,132 @@
+{
+  "profile": "course",
+  "story": "O7",
+  "inputs": {
+    "tag": "pixar"
+  },
+  "result": {
+    "tag": "pixar",
+    "items": [
+      {
+        "_id": 1,
+        "title": "Toy Story (1995)",
+        "tag": "pixar",
+        "applications": 131
+      },
+      {
+        "_id": 68954,
+        "title": "Up (2009)",
+        "tag": "pixar",
+        "applications": 121
+      },
+      {
+        "_id": 60069,
+        "title": "WALL\u00b7E (2008)",
+        "tag": "pixar",
+        "applications": 120
+      },
+      {
+        "_id": 4886,
+        "title": "Monsters, Inc. (2001)",
+        "tag": "pixar",
+        "applications": 110
+      },
+      {
+        "_id": 8961,
+        "title": "Incredibles, The (2004)",
+        "tag": "pixar",
+        "applications": 110
+      },
+      {
+        "_id": 6377,
+        "title": "Finding Nemo (2003)",
+        "tag": "pixar",
+        "applications": 105
+      },
+      {
+        "_id": 50872,
+        "title": "Ratatouille (2007)",
+        "tag": "pixar",
+        "applications": 90
+      },
+      {
+        "_id": 134853,
+        "title": "Inside Out (2015)",
+        "tag": "pixar",
+        "applications": 84
+      },
+      {
+        "_id": 3114,
+        "title": "Toy Story 2 (1999)",
+        "tag": "pixar",
+        "applications": 72
+      },
+      {
+        "_id": 78499,
+        "title": "Toy Story 3 (2010)",
+        "tag": "pixar",
+        "applications": 61
+      },
+      {
+        "_id": 177765,
+        "title": "Coco (2017)",
+        "tag": "pixar",
+        "applications": 61
+      },
+      {
+        "_id": 225173,
+        "title": "Soul (2020)",
+        "tag": "pixar",
+        "applications": 49
+      },
+      {
+        "_id": 2355,
+        "title": "Bug's Life, A (1998)",
+        "tag": "pixar",
+        "applications": 46
+      },
+      {
+        "_id": 187541,
+        "title": "Incredibles 2 (2018)",
+        "tag": "pixar",
+        "applications": 38
+      },
+      {
+        "_id": 95167,
+        "title": "Brave (2012)",
+        "tag": "pixar",
+        "applications": 35
+      },
+      {
+        "_id": 45517,
+        "title": "Cars (2006)",
+        "tag": "pixar",
+        "applications": 33
+      },
+      {
+        "_id": 5218,
+        "title": "Ice Age (2002)",
+        "tag": "pixar",
+        "applications": 29
+      },
+      {
+        "_id": 103141,
+        "title": "Monsters University (2013)",
+        "tag": "pixar",
+        "applications": 29
+      },
+      {
+        "_id": 157296,
+        "title": "Finding Dory (2016)",
+        "tag": "pixar",
+        "applications": 20
+      },
+      {
+        "_id": 201588,
+        "title": "Toy Story 4 (2019)",
+        "tag": "pixar",
+        "applications": 16
+      }
+    ]
+  }
+}

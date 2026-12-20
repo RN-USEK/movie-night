@@ -1,0 +1,21 @@
+{
+  "profile": "smoke",
+  "story": "O5",
+  "inputs": {
+    "userId": 3
+  },
+  "result": {
+    "userId": 3,
+    "found": true,
+    "items": [
+      {
+        "addedAt": "2024-01-02T00:00:00+00:00",
+        "title": "No Year Title"
+      },
+      {
+        "addedAt": "2024-01-01T00:00:00+00:00",
+        "title": "Am\u00e9lie (2001)"
+      }
+    ]
+  }
+}

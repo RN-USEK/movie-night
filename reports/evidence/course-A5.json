@@ -1,0 +1,113 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "questionId": "A5",
+  "method": "Spark SQL",
+  "question": "Which heavily rated titles divide opinion and may benefit from targeted placement?",
+  "denominator": "Titles with at least 100 ratings. Percentiles use percentile_approx. The cohort has 2594645 rating events.",
+  "answer": "Room, The (2003) has the widest interquartile range among titles with at least 100 ratings: 3.000 (median 2.000, 104 ratings).",
+  "decision": "Give Room, The (2003) a targeted slot for viewers who like a debate, rather than using it as a safe default.",
+  "rows": 3933,
+  "sample": [
+    {
+      "movieId": 74754,
+      "title": "Room, The (2003)",
+      "ratingCount": 104,
+      "p25": 0.5,
+      "median": 2.0,
+      "p75": 3.5,
+      "iqr": 3.0,
+      "rank": 1
+    },
+    {
+      "movieId": 78772,
+      "title": "Twilight Saga: Eclipse, The (2010)",
+      "ratingCount": 318,
+      "p25": 1.0,
+      "median": 2.5,
+      "p75": 3.5,
+      "iqr": 2.5,
+      "rank": 2
+    },
+    {
+      "movieId": 72407,
+      "title": "Twilight Saga: New Moon, The (2009)",
+      "ratingCount": 317,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 3.5,
+      "iqr": 2.5,
+      "rank": 3
+    },
+    {
+      "movieId": 8531,
+      "title": "White Chicks (2004)",
+      "ratingCount": 244,
+      "p25": 1.0,
+      "median": 2.5,
+      "p75": 3.5,
+      "iqr": 2.5,
+      "rank": 4
+    },
+    {
+      "movieId": 1924,
+      "title": "Plan 9 from Outer Space (1959)",
+      "ratingCount": 229,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 3.5,
+      "iqr": 2.5,
+      "rank": 5
+    },
+    {
+      "movieId": 98203,
+      "title": "Twilight Saga: Breaking Dawn - Part 2, The (2012)",
+      "ratingCount": 181,
+      "p25": 1.5,
+      "median": 2.5,
+      "p75": 4.0,
+      "iqr": 2.5,
+      "rank": 6
+    },
+    {
+      "movieId": 78893,
+      "title": "Last Airbender, The (2010)",
+      "ratingCount": 156,
+      "p25": 0.5,
+      "median": 1.5,
+      "p75": 3.0,
+      "iqr": 2.5,
+      "rank": 7
+    },
+    {
+      "movieId": 3054,
+      "title": "Pok\u00e9mon: The First Movie (1998)",
+      "ratingCount": 155,
+      "p25": 1.0,
+      "median": 2.5,
+      "p75": 3.5,
+      "iqr": 2.5,
+      "rank": 8
+    },
+    {
+      "movieId": 312,
+      "title": "Stuart Saves His Family (1995)",
+      "ratingCount": 109,
+      "p25": 1.5,
+      "median": 3.0,
+      "p75": 4.0,
+      "iqr": 2.5,
+      "rank": 9
+    },
+    {
+      "movieId": 2460,
+      "title": "Texas Chainsaw Massacre 2, The (1986)",
+      "ratingCount": 100,
+      "p25": 1.0,
+      "median": 2.5,
+      "p75": 3.5,
+      "iqr": 2.5,
+      "rank": 10
+    }
+  ]
+}

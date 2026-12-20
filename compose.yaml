@@ -1,0 +1,20 @@
+services:
+  mongo:
+    # MongoDB 8.0 exits on this host. Linux 7.0.0 is in the 6.19–7.0.13
+    # window where 8.0 either crashes or refuses to start (SERVER-121912,
+    # SERVER-125742). MongoDB 7.0 is outside that incompatibility.
+    image: mongo:7.0
+    container_name: movie-night-mongo
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - movie_night_mongo:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ ping: 1 }).ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 10s
+
+volumes:
+  movie_night_mongo:

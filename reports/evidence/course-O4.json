@@ -1,0 +1,152 @@
+{
+  "profile": "course",
+  "story": "O4",
+  "inputs": {
+    "movieId": 1,
+    "emptyGenreMovieId": 83773
+  },
+  "result": {
+    "movieId": 1,
+    "found": true,
+    "title": "Toy Story (1995)",
+    "items": [
+      {
+        "_id": 3114,
+        "title": "Toy Story 2 (1999)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 4
+      },
+      {
+        "_id": 4016,
+        "title": "Emperor's New Groove, The (2000)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 3
+      },
+      {
+        "_id": 4886,
+        "title": "Monsters, Inc. (2001)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 3
+      },
+      {
+        "_id": 4306,
+        "title": "Shrek (2001)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 2
+      },
+      {
+        "_id": 78499,
+        "title": "Toy Story 3 (2010)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 2
+      },
+      {
+        "_id": 131248,
+        "title": "Brother Bear 2 (2006)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 2
+      },
+      {
+        "_id": 136016,
+        "title": "The Good Dinosaur (2015)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 2
+      },
+      {
+        "_id": 166461,
+        "title": "Moana (2016)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 2
+      },
+      {
+        "_id": 281096,
+        "title": "Puss in Boots: The Last Wish (2022)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 2
+      },
+      {
+        "_id": 2294,
+        "title": "Antz (1998)",
+        "sharedGenres": [
+          "Adventure",
+          "Animation",
+          "Children",
+          "Comedy",
+          "Fantasy"
+        ],
+        "sharedGenreCount": 5,
+        "sharedTagCount": 1
+      }
+    ]
+  },
+  "emptyGenres": {
+    "movieId": 83773,
+    "found": true,
+    "title": "Away with Words (San tiao ren) (1999)",
+    "items": [],
+    "message": "This movie lists no genres, so there are no similar titles to suggest."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "profile": "smoke",
+  "story": "O6",
+  "inputs": {
+    "releaseDecade": 2000
+  },
+  "result": {
+    "releaseDecade": 2000,
+    "movieCount": 3,
+    "missingGenreCount": 0,
+    "genreAssignmentCount": 5,
+    "genreCountLabel": "A movie is counted once for each of its genres. The genre counts can add up to more than the number of movies.",
+    "genreBreakdown": [
+      {
+        "movieCount": 2,
+        "genre": "Comedy"
+      },
+      {
+        "movieCount": 1,
+        "genre": "Action"
+      },
+      {
+        "movieCount": 1,
+        "genre": "Adventure"
+      },
+      {
+        "movieCount": 1,
+        "genre": "Romance"
+      }
+    ]
+  }
+}

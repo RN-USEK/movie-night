@@ -1,0 +1,43 @@
+{
+  "database": "movie_night",
+  "collection": "movies",
+  "attempt": "genres stored as a string instead of an array",
+  "movieCountBefore": 87585,
+  "movieCountAfter": 87585,
+  "rejection": {
+    "code": 121,
+    "message": "Document failed validation",
+    "details": {
+      "index": 0,
+      "code": 121,
+      "errmsg": "Document failed validation",
+      "errInfo": {
+        "failingDocumentId": 2000000001,
+        "details": {
+          "operatorName": "$jsonSchema",
+          "schemaRulesNotSatisfied": [
+            {
+              "operatorName": "properties",
+              "propertiesNotSatisfied": [
+                {
+                  "propertyName": "genres",
+                  "details": [
+                    {
+                      "operatorName": "bsonType",
+                      "specifiedAs": {
+                        "bsonType": "array"
+                      },
+                      "reason": "type did not match",
+                      "consideredValue": "Comedy",
+                      "consideredType": "string"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

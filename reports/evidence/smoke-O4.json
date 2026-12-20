@@ -1,0 +1,76 @@
+{
+  "profile": "smoke",
+  "story": "O4",
+  "inputs": {
+    "movieId": 1,
+    "emptyGenreMovieId": 4
+  },
+  "result": {
+    "movieId": 1,
+    "found": true,
+    "title": "Am\u00e9lie (2001)",
+    "items": [
+      {
+        "_id": 6,
+        "title": "The Trailing Space (1948) ",
+        "sharedGenres": [
+          "Comedy"
+        ],
+        "sharedGenreCount": 1,
+        "sharedTagCount": 0
+      },
+      {
+        "_id": 10,
+        "title": "Unseen One (2011)",
+        "sharedGenres": [
+          "Comedy"
+        ],
+        "sharedGenreCount": 1,
+        "sharedTagCount": 0
+      },
+      {
+        "_id": 11,
+        "title": "Unseen Two (2012)",
+        "sharedGenres": [
+          "Comedy"
+        ],
+        "sharedGenreCount": 1,
+        "sharedTagCount": 0
+      },
+      {
+        "_id": 18,
+        "title": "Unseen Nine (2020)",
+        "sharedGenres": [
+          "Romance"
+        ],
+        "sharedGenreCount": 1,
+        "sharedTagCount": 0
+      },
+      {
+        "_id": 19,
+        "title": "Unseen Ten (2021)",
+        "sharedGenres": [
+          "Romance"
+        ],
+        "sharedGenreCount": 1,
+        "sharedTagCount": 0
+      },
+      {
+        "_id": 20,
+        "title": "Whitespace Tag Movie (2004)",
+        "sharedGenres": [
+          "Comedy"
+        ],
+        "sharedGenreCount": 1,
+        "sharedTagCount": 0
+      }
+    ]
+  },
+  "emptyGenres": {
+    "movieId": 4,
+    "found": true,
+    "title": "Bare Catalogue (1980)",
+    "items": [],
+    "message": "This movie lists no genres, so there are no similar titles to suggest."
+  }
+}

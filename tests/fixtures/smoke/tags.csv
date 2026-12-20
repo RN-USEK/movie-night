@@ -1,0 +1,18 @@
+userId,movieId,tag,timestamp
+10,1,  Paris  ,100
+10,1,PARIS,101
+10,1,paris,102
+11,1,french,103
+11,1,French,104
+11,1,Café,105
+11,1,café,106
+12,1,romance,107
+13,1,whimsical,108
+14,1,oscar,109
+15,1,cafe,110
+16,1,sixth-should-drop,111
+20,3,sci fi,112
+20,3,Sci-Fi,113
+21,99999,orphan,114
+22,20,  Too   Much   Space ,115
+23,2,,116

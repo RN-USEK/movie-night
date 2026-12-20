@@ -1,0 +1,93 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "questionId": "A3",
+  "method": "DataFrame",
+  "question": "How has each genre\u2019s share of monthly rating activity changed over time?",
+  "denominator": "Each month's share uses that month's unexpanded rating events as the denominator. The cohort has 2594645 rating events in total.",
+  "answer": "In 1998-05, Drama accounts for 53.5% of rating events (491 of 917). The first and last rating months are flagged partial. Genre shares can overlap.",
+  "decision": "Time a Drama promotion around 1998-05, and do not treat a flagged boundary month as a full trend.",
+  "rows": 6327,
+  "sample": [
+    {
+      "genre": "Drama",
+      "ratingMonth": "1998-05",
+      "genreRatingCount": 491,
+      "allRatingCount": 917,
+      "ratingShare": 0.5354416575790621,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "1996-02",
+      "genreRatingCount": 17,
+      "allRatingCount": 32,
+      "ratingShare": 0.53125,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "1999-10",
+      "genreRatingCount": 16585,
+      "allRatingCount": 31346,
+      "ratingShare": 0.5290946213232949,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "2012-03",
+      "genreRatingCount": 1920,
+      "allRatingCount": 3665,
+      "ratingShare": 0.5238744884038199,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "2012-12",
+      "genreRatingCount": 2628,
+      "allRatingCount": 5075,
+      "ratingShare": 0.5178325123152709,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "2013-06",
+      "genreRatingCount": 1850,
+      "allRatingCount": 3586,
+      "ratingShare": 0.5158951477969883,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "1996-03",
+      "genreRatingCount": 401,
+      "allRatingCount": 778,
+      "ratingShare": 0.5154241645244216,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "2013-09",
+      "genreRatingCount": 2263,
+      "allRatingCount": 4438,
+      "ratingShare": 0.5099143758449752,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "2014-05",
+      "genreRatingCount": 1996,
+      "allRatingCount": 3917,
+      "ratingShare": 0.5095736533061016,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "1999-09",
+      "genreRatingCount": 1398,
+      "allRatingCount": 2747,
+      "ratingShare": 0.5089188205314888,
+      "partialMonth": false
+    }
+  ]
+}

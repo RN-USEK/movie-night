@@ -1,0 +1,141 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "questionId": "A1",
+  "method": "DataFrame",
+  "question": "Which titles combine high rating volume and strong ratings and could anchor the homepage?",
+  "denominator": "All 2594645 clean cohort ratings. Adjusted rating uses a prior of 50 toward the cohort mean of 3.547.",
+  "answer": "Shawshank Redemption, The (1994) combines the highest rating volume with the strongest adjusted rating in that group: 8279 ratings, mean 4.406, adjusted 4.401.",
+  "decision": "Anchor the homepage on Shawshank Redemption, The (1994).",
+  "rows": 37673,
+  "sample": [
+    {
+      "movieId": 318,
+      "title": "Shawshank Redemption, The (1994)",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseDecade": 1990,
+      "ratingCount": 8279,
+      "meanRating": 4.406268873052301,
+      "adjustedRating": 4.401109295004868
+    },
+    {
+      "movieId": 858,
+      "title": "Godfather, The (1972)",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseDecade": 1970,
+      "ratingCount": 5276,
+      "meanRating": 4.351876421531463,
+      "adjustedRating": 4.344318309818915
+    },
+    {
+      "movieId": 527,
+      "title": "Schindler's List (1993)",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "releaseDecade": 1990,
+      "ratingCount": 5959,
+      "meanRating": 4.25650276892096,
+      "adjustedRating": 4.250597323697044
+    },
+    {
+      "movieId": 50,
+      "title": "Usual Suspects, The (1995)",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseDecade": 1990,
+      "ratingCount": 5463,
+      "meanRating": 4.250045762401611,
+      "adjustedRating": 4.243667570849907
+    },
+    {
+      "movieId": 2959,
+      "title": "Fight Club (1999)",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseDecade": 1990,
+      "ratingCount": 6231,
+      "meanRating": 4.209597175413256,
+      "adjustedRating": 4.204320859432501
+    },
+    {
+      "movieId": 296,
+      "title": "Pulp Fiction (1994)",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseDecade": 1990,
+      "ratingCount": 7890,
+      "meanRating": 4.195564005069708,
+      "adjustedRating": 4.191478503538481
+    },
+    {
+      "movieId": 2571,
+      "title": "Matrix, The (1999)",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "releaseDecade": 1990,
+      "ratingCount": 7535,
+      "meanRating": 4.145653616456536,
+      "adjustedRating": 4.141705908779899
+    },
+    {
+      "movieId": 593,
+      "title": "Silence of the Lambs, The (1991)",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "releaseDecade": 1990,
+      "ratingCount": 7221,
+      "meanRating": 4.145132253150533,
+      "adjustedRating": 4.1410176479295195
+    },
+    {
+      "movieId": 1196,
+      "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "releaseDecade": 1980,
+      "ratingCount": 5834,
+      "meanRating": 4.140812478573877,
+      "adjustedRating": 4.13576466996865
+    },
+    {
+      "movieId": 1198,
+      "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "releaseDecade": 1980,
+      "ratingCount": 5456,
+      "meanRating": 4.120967741935484,
+      "adjustedRating": 4.1157535993635195
+    }
+  ]
+}

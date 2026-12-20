@@ -1,0 +1,42 @@
+{
+  "profile": "smoke",
+  "runId": "20261218T153042Z",
+  "silverPath": "C:\\Users\\rox\\Documents\\Big Data\\data\\silver\\smoke\\20261218T153042Z",
+  "ratings": {
+    "validRows": 14,
+    "rejectedRows": 4,
+    "inputRows": 18,
+    "parseFailures": 2,
+    "missingIds": 1,
+    "invalidRatings": 1,
+    "invalidTimestamps": 0,
+    "conflictingPairs": 1,
+    "dedupedRows": 11,
+    "duplicateRowsRemoved": 3,
+    "inCohortRows": 10,
+    "cohortExcluded": 1,
+    "finalRows": 9,
+    "missingForeignKeyRows": 1
+  },
+  "tags": {
+    "validRows": 16,
+    "rejectedRows": 1,
+    "inputRows": 17,
+    "parseFailures": 0,
+    "missingIds": 0,
+    "invalidTimestamps": 0,
+    "blankTags": 1,
+    "dedupedRows": 16,
+    "duplicateRowsRemoved": 0,
+    "finalRows": 15,
+    "missingForeignKeyRows": 1
+  },
+  "metadataGaps": {
+    "moviesMissingReleaseYear": 2,
+    "moviesMissingGenres": 1,
+    "ratingsWithUnknownReleaseYear": 0,
+    "ratingsWithNoGenres": 0
+  },
+  "movies": 20,
+  "profiles": 4
+}

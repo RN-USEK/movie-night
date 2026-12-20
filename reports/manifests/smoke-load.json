@@ -1,0 +1,45 @@
+{
+  "profile": "smoke",
+  "database": "movie_night_smoke",
+  "loadedAt": "2026-12-18T15:30:25.398525+00:00",
+  "python": "3.11.9",
+  "pymongo": "4.19.0",
+  "checksums": {
+    "movies.csv": "894d4c566b3bf2ea9e1ac4dfcc3670bf",
+    "ratings.csv": "c2ee37dcff89bbd6023263374d46a7ee",
+    "tags.csv": "311331be6d198fb1d40bf142e70a4559"
+  },
+  "cohort": {
+    "rule": "SHA-256(\"movie-night-v1:\" + decimal user id), tie-break numeric user id",
+    "cohortSize": 4,
+    "distinctValidUsers": 5,
+    "loadedProfiles": 4,
+    "firstUserId": 3,
+    "lastUserId": 1
+  },
+  "counts": {
+    "movies": 20,
+    "user_profiles": 4,
+    "watchlist": 0,
+    "moviesPlusProfiles": 24
+  },
+  "removedStale": {
+    "movies": 0,
+    "user_profiles": 0
+  },
+  "movies": {
+    "source_rows": 20,
+    "missing_release_year": 2,
+    "missing_genres": 1
+  },
+  "tags": {
+    "source_rows": 17,
+    "counted_applications": 15,
+    "unknown_movie": 1,
+    "blank_tag": 1
+  },
+  "ratingsScan": {
+    "source_rows": 18,
+    "rejected_user_id": 2
+  }
+}

@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+ml-32m/
+data/silver/
+data/gold/
+data/models/
+data/scaling/
+spark-warehouse/
+metastore_db/
+derby.log
+*.parquet
+.ipynb_checkpoints/
+
+# Local study notes. Keep them on disk, but leave them out of GitHub.
+MOVIELENS_IMPLEMENTATION_PLAN.md
+docs/student-guide.md
+docs/project-deep-dive.md
+docs/teacher-presentation.md
+docs/jury-presentation/

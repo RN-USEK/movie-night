@@ -1,0 +1,160 @@
+{
+  "profile": "course",
+  "silverRunId": "20261110T100713Z",
+  "hardware": {
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "logicalCpus": 8,
+    "memoryBytes": 25016029184
+  },
+  "boundaries": {
+    "timed": "slice read, silver rating transform, and parquet writes of the three gold tables",
+    "excluded": "connector read, slice staging, MongoDB publication, and ALS",
+    "freshProcessPerCoreCount": true,
+    "shufflePartitions": 32,
+    "movieDimension": "held fixed and loaded before the clock"
+  },
+  "staged": [
+    {
+      "fraction": 0.1,
+      "rankCutoff": 1600,
+      "rows": 258023,
+      "users": 1600,
+      "path": "/home/rab/Documents/Master/Big Data/data/scaling/course/ratings_p010"
+    },
+    {
+      "fraction": 0.5,
+      "rankCutoff": 8000,
+      "rows": 1312261,
+      "users": 8000,
+      "path": "/home/rab/Documents/Master/Big Data/data/scaling/course/ratings_p050"
+    },
+    {
+      "fraction": 1.0,
+      "rankCutoff": 16000,
+      "rows": 2594645,
+      "users": 16000,
+      "path": "/home/rab/Documents/Master/Big Data/data/scaling/course/ratings_p100"
+    }
+  ],
+  "measurements": [
+    {
+      "cores": 1,
+      "fraction": 0.1,
+      "rankCutoff": 1600,
+      "inputRows": 258023,
+      "inputUsers": 1600,
+      "seconds": 19.316808671996114,
+      "scoreRows": 15884,
+      "decadeRows": 228,
+      "monthlyRows": 6270,
+      "shuffleBytesWritten": 13479463,
+      "shuffleRecordsWritten": 778612
+    },
+    {
+      "cores": 1,
+      "fraction": 0.5,
+      "rankCutoff": 8000,
+      "inputRows": 1312261,
+      "inputUsers": 8000,
+      "seconds": 18.041744443995412,
+      "scoreRows": 28916,
+      "decadeRows": 241,
+      "monthlyRows": 6327,
+      "shuffleBytesWritten": 37609267,
+      "shuffleRecordsWritten": 2312748
+    },
+    {
+      "cores": 1,
+      "fraction": 1.0,
+      "rankCutoff": 16000,
+      "inputRows": 2594645,
+      "inputUsers": 16000,
+      "seconds": 22.215114648992312,
+      "scoreRows": 37673,
+      "decadeRows": 245,
+      "monthlyRows": 6327,
+      "shuffleBytesWritten": 60452730,
+      "shuffleRecordsWritten": 3855031
+    },
+    {
+      "cores": 2,
+      "fraction": 0.1,
+      "rankCutoff": 1600,
+      "inputRows": 258023,
+      "inputUsers": 1600,
+      "seconds": 17.725121583003784,
+      "scoreRows": 15884,
+      "decadeRows": 228,
+      "monthlyRows": 6270,
+      "shuffleBytesWritten": 13508832,
+      "shuffleRecordsWritten": 778816
+    },
+    {
+      "cores": 2,
+      "fraction": 0.5,
+      "rankCutoff": 8000,
+      "inputRows": 1312261,
+      "inputUsers": 8000,
+      "seconds": 14.797107569989748,
+      "scoreRows": 28916,
+      "decadeRows": 241,
+      "monthlyRows": 6327,
+      "shuffleBytesWritten": 37736876,
+      "shuffleRecordsWritten": 2319299
+    },
+    {
+      "cores": 2,
+      "fraction": 1.0,
+      "rankCutoff": 16000,
+      "inputRows": 2594645,
+      "inputUsers": 16000,
+      "seconds": 17.06414738300373,
+      "scoreRows": 37673,
+      "decadeRows": 245,
+      "monthlyRows": 6327,
+      "shuffleBytesWritten": 60395997,
+      "shuffleRecordsWritten": 3848933
+    },
+    {
+      "cores": 4,
+      "fraction": 0.1,
+      "rankCutoff": 1600,
+      "inputRows": 258023,
+      "inputUsers": 1600,
+      "seconds": 16.66130355000496,
+      "scoreRows": 15884,
+      "decadeRows": 228,
+      "monthlyRows": 6270,
+      "shuffleBytesWritten": 13614228,
+      "shuffleRecordsWritten": 785471
+    },
+    {
+      "cores": 4,
+      "fraction": 0.5,
+      "rankCutoff": 8000,
+      "inputRows": 1312261,
+      "inputUsers": 8000,
+      "seconds": 12.998934668998118,
+      "scoreRows": 28916,
+      "decadeRows": 241,
+      "monthlyRows": 6327,
+      "shuffleBytesWritten": 37751811,
+      "shuffleRecordsWritten": 2313389
+    },
+    {
+      "cores": 4,
+      "fraction": 1.0,
+      "rankCutoff": 16000,
+      "inputRows": 2594645,
+      "inputUsers": 16000,
+      "seconds": 13.652436074989964,
+      "scoreRows": 37673,
+      "decadeRows": 245,
+      "monthlyRows": 6327,
+      "shuffleBytesWritten": 60620998,
+      "shuffleRecordsWritten": 3855876
+    }
+  ],
+  "explanation": "On the full cohort, 4 cores took 13.7s and 1 core took 22.2s, a 1.63x speedup from a 4x core increase. Shuffle bytes on that slice stay near 60.5 MB at 1 core and 60.6 MB at 4 cores, so the extra cores split one shuffle. Wall time stays nearly flat as the data grows: at 1 core the 100% slice (2,594,645 rows, 60.5 MB shuffled) took 22.2s and the 10% slice (258,023 rows, 13.5 MB shuffled) took 19.3s, 1.15x the time for 10.1x the rows. Shuffle partitions stay at 32, so every configuration launches the same task count, and the movie table plus the gold writes barely change size (monthly rows 6,270 versus 6,327). That fixed work dominates the rating volume, which is why 4 cores on the 10% slice takes 16.7s while 4 cores on the full slice takes 13.7s."
+}

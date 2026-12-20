@@ -1,0 +1,189 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "movie_night.movies_index_benchmark",
+    "indexFilterSet": false,
+    "parsedQuery": {
+      "titleSort": {
+        "$regex": "^toy story"
+      }
+    },
+    "queryHash": "A7F8943D",
+    "planCacheKey": "902A402F",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "winningPlan": {
+      "stage": "LIMIT",
+      "limitAmount": 20,
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "transformBy": {
+          "title": 1,
+          "releaseYear": 1,
+          "titleSort": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "inputStage": {
+            "stage": "IXSCAN",
+            "keyPattern": {
+              "titleSort": 1,
+              "_id": 1
+            },
+            "indexName": "candidate_o3",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "titleSort": [],
+              "_id": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "titleSort": [
+                "[\"toy story\", \"toy storz\")",
+                "[/^toy story/, /^toy story/]"
+              ],
+              "_id": [
+                "[MinKey, MaxKey]"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 9,
+    "executionTimeMillis": 1,
+    "totalKeysExamined": 10,
+    "totalDocsExamined": 9,
+    "executionStages": {
+      "stage": "LIMIT",
+      "nReturned": 9,
+      "executionTimeMillisEstimate": 0,
+      "works": 11,
+      "advanced": 9,
+      "needTime": 1,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "limitAmount": 20,
+      "inputStage": {
+        "stage": "PROJECTION_SIMPLE",
+        "nReturned": 9,
+        "executionTimeMillisEstimate": 0,
+        "works": 11,
+        "advanced": 9,
+        "needTime": 1,
+        "needYield": 0,
+        "saveState": 0,
+        "restoreState": 0,
+        "isEOF": 1,
+        "transformBy": {
+          "title": 1,
+          "releaseYear": 1,
+          "titleSort": 1
+        },
+        "inputStage": {
+          "stage": "FETCH",
+          "nReturned": 9,
+          "executionTimeMillisEstimate": 0,
+          "works": 11,
+          "advanced": 9,
+          "needTime": 1,
+          "needYield": 0,
+          "saveState": 0,
+          "restoreState": 0,
+          "isEOF": 1,
+          "docsExamined": 9,
+          "alreadyHasObj": 0,
+          "inputStage": {
+            "stage": "IXSCAN",
+            "nReturned": 9,
+            "executionTimeMillisEstimate": 0,
+            "works": 11,
+            "advanced": 9,
+            "needTime": 1,
+            "needYield": 0,
+            "saveState": 0,
+            "restoreState": 0,
+            "isEOF": 1,
+            "keyPattern": {
+              "titleSort": 1,
+              "_id": 1
+            },
+            "indexName": "candidate_o3",
+            "isMultiKey": false,
+            "multiKeyPaths": {
+              "titleSort": [],
+              "_id": []
+            },
+            "isUnique": false,
+            "isSparse": false,
+            "isPartial": false,
+            "indexVersion": 2,
+            "direction": "forward",
+            "indexBounds": {
+              "titleSort": [
+                "[\"toy story\", \"toy storz\")",
+                "[/^toy story/, /^toy story/]"
+              ],
+              "_id": [
+                "[MinKey, MaxKey]"
+              ]
+            },
+            "keysExamined": 10,
+            "seeks": 2,
+            "dupsTested": 0,
+            "dupsDropped": 0
+          }
+        }
+      }
+    }
+  },
+  "command": {
+    "find": "movies_index_benchmark",
+    "filter": {
+      "titleSort": {
+        "$regex": "^toy story"
+      }
+    },
+    "projection": {
+      "title": 1,
+      "releaseYear": 1,
+      "titleSort": 1
+    },
+    "sort": {
+      "titleSort": 1,
+      "_id": 1
+    },
+    "limit": 20,
+    "$db": "movie_night"
+  },
+  "serverInfo": {
+    "host": "c91d5f4bd807",
+    "port": 27017,
+    "version": "7.0.45",
+    "gitVersion": "a52313e13ab55c9bddf7c3ff91dab286fa381796"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "forceClassicEngine"
+  },
+  "ok": 1.0
+}

@@ -1,0 +1,21 @@
+{
+  "profile": "course",
+  "story": "O5",
+  "inputs": {
+    "userId": 67682
+  },
+  "result": {
+    "userId": 67682,
+    "found": true,
+    "items": [
+      {
+        "addedAt": "2024-01-02T00:00:00+00:00",
+        "title": "Jumanji (1995)"
+      },
+      {
+        "addedAt": "2024-01-01T00:00:00+00:00",
+        "title": "Toy Story (1995)"
+      }
+    ]
+  }
+}

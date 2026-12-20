@@ -1,0 +1,87 @@
+{
+  "profile": "smoke",
+  "runId": "20261218T153042Z",
+  "questionId": "A6",
+  "method": "DataFrame",
+  "question": "Which viewer-applied tags could label collections within each genre?",
+  "denominator": "Cleaned tag events, including viewers outside the 9-event rating cohort. A tag needs 1 distinct taggers.",
+  "answer": "In Comedy, \u201cparis\u201d comes from 1 distinct viewer and 3 applications. 9 of 9 taggers are outside the rating cohort.",
+  "decision": "Label a Comedy collection with \u201cparis\u201d.",
+  "rows": 21,
+  "sample": [
+    {
+      "genre": "Comedy",
+      "rank": 1,
+      "tag": "paris",
+      "distinctTaggers": 1,
+      "applications": 3
+    },
+    {
+      "genre": "Romance",
+      "rank": 1,
+      "tag": "paris",
+      "distinctTaggers": 1,
+      "applications": 3
+    },
+    {
+      "genre": "Comedy",
+      "rank": 2,
+      "tag": "caf\u00e9",
+      "distinctTaggers": 1,
+      "applications": 2
+    },
+    {
+      "genre": "Romance",
+      "rank": 2,
+      "tag": "caf\u00e9",
+      "distinctTaggers": 1,
+      "applications": 2
+    },
+    {
+      "genre": "Comedy",
+      "rank": 3,
+      "tag": "french",
+      "distinctTaggers": 1,
+      "applications": 2
+    },
+    {
+      "genre": "Romance",
+      "rank": 3,
+      "tag": "french",
+      "distinctTaggers": 1,
+      "applications": 2
+    },
+    {
+      "genre": "Comedy",
+      "rank": 4,
+      "tag": "cafe",
+      "distinctTaggers": 1,
+      "applications": 1
+    },
+    {
+      "genre": "Romance",
+      "rank": 4,
+      "tag": "cafe",
+      "distinctTaggers": 1,
+      "applications": 1
+    },
+    {
+      "genre": "Comedy",
+      "rank": 5,
+      "tag": "oscar",
+      "distinctTaggers": 1,
+      "applications": 1
+    },
+    {
+      "genre": "Romance",
+      "rank": 5,
+      "tag": "oscar",
+      "distinctTaggers": 1,
+      "applications": 1
+    }
+  ],
+  "taggers": {
+    "distinctTaggers": 9,
+    "outsideRatingCohort": 9
+  }
+}

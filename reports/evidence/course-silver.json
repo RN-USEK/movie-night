@@ -1,0 +1,42 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "silverPath": "C:\\Users\\rox\\Documents\\Big Data\\data\\silver\\course\\20261218T155006Z",
+  "ratings": {
+    "validRows": 32000204,
+    "rejectedRows": 0,
+    "inputRows": 32000204,
+    "parseFailures": 0,
+    "missingIds": 0,
+    "invalidRatings": 0,
+    "invalidTimestamps": 0,
+    "conflictingPairs": 0,
+    "dedupedRows": 32000204,
+    "duplicateRowsRemoved": 0,
+    "inCohortRows": 2594645,
+    "cohortExcluded": 29405559,
+    "finalRows": 2594645,
+    "missingForeignKeyRows": 0
+  },
+  "tags": {
+    "validRows": 2000063,
+    "rejectedRows": 9,
+    "inputRows": 2000072,
+    "parseFailures": 3,
+    "missingIds": 0,
+    "invalidTimestamps": 0,
+    "blankTags": 6,
+    "dedupedRows": 2000062,
+    "duplicateRowsRemoved": 1,
+    "finalRows": 2000062,
+    "missingForeignKeyRows": 0
+  },
+  "metadataGaps": {
+    "moviesMissingReleaseYear": 617,
+    "moviesMissingGenres": 7080,
+    "ratingsWithUnknownReleaseYear": 2816,
+    "ratingsWithNoGenres": 4272
+  },
+  "movies": 87585,
+  "profiles": 16000
+}

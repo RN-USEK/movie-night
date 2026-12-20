@@ -1,0 +1,69 @@
+{
+  "profile": "smoke",
+  "runId": "20261218T153042Z",
+  "questionId": "A4",
+  "method": "Spark SQL",
+  "question": "Which well-rated titles with modest activity deserve a hidden-gems row?",
+  "denominator": "Titles with 1 to 3 cohort ratings. Ties break toward the smaller movie id. The score uses all 9 rating events.",
+  "answer": "In Drama, Cold Item (2015) leads the hidden-gem list with an adjusted rating of 3.911 on 1 rating.",
+  "decision": "Add a hidden-gems row for Drama and rank it by adjusted rating inside the 1\u20133 rating window.",
+  "rows": 7,
+  "sample": [
+    {
+      "genre": "Action",
+      "movieId": 3,
+      "title": "Multi Genre (1999)",
+      "adjustedRating": 3.9008714596949887,
+      "ratingCount": 1,
+      "rank": 1
+    },
+    {
+      "genre": "Action",
+      "movieId": 9,
+      "title": "Popular Fallback (2005)",
+      "adjustedRating": 3.883547008547008,
+      "ratingCount": 2,
+      "rank": 2
+    },
+    {
+      "genre": "Adventure",
+      "movieId": 9,
+      "title": "Popular Fallback (2005)",
+      "adjustedRating": 3.883547008547008,
+      "ratingCount": 2,
+      "rank": 1
+    },
+    {
+      "genre": "Comedy",
+      "movieId": 10,
+      "title": "Unseen One (2011)",
+      "adjustedRating": 3.8714596949891065,
+      "ratingCount": 1,
+      "rank": 1
+    },
+    {
+      "genre": "Drama",
+      "movieId": 8,
+      "title": "Cold Item (2015)",
+      "adjustedRating": 3.910675381263616,
+      "ratingCount": 1,
+      "rank": 1
+    },
+    {
+      "genre": "Mystery",
+      "movieId": 8,
+      "title": "Cold Item (2015)",
+      "adjustedRating": 3.910675381263616,
+      "ratingCount": 1,
+      "rank": 1
+    },
+    {
+      "genre": "Sci-Fi",
+      "movieId": 3,
+      "title": "Multi Genre (1999)",
+      "adjustedRating": 3.9008714596949887,
+      "ratingCount": 1,
+      "rank": 1
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "profile": "smoke",
+  "runId": "20261218T153042Z",
+  "createdAt": "2026-12-18T15:30:55.772400+00:00",
+  "cohortSalt": "movie-night-v1:",
+  "cohortSize": 4,
+  "moviesFromConnector": 20,
+  "checksums": {
+    "movies.csv": "894d4c566b3bf2ea9e1ac4dfcc3670bf",
+    "ratings.csv": "c2ee37dcff89bbd6023263374d46a7ee",
+    "tags.csv": "311331be6d198fb1d40bf142e70a4559"
+  },
+  "python": "3.11.9",
+  "spark": "4.0.5",
+  "pymongo": "4.19.0",
+  "connector": "org.mongodb.spark:mongo-spark-connector_2.13:11.1.0",
+  "sparkMaster": "local[4]",
+  "timeZone": "UTC",
+  "ratings": {
+    "validRows": 14,
+    "rejectedRows": 4,
+    "inputRows": 18,
+    "parseFailures": 2,
+    "missingIds": 1,
+    "invalidRatings": 1,
+    "invalidTimestamps": 0,
+    "conflictingPairs": 1,
+    "dedupedRows": 11,
+    "duplicateRowsRemoved": 3,
+    "inCohortRows": 10,
+    "cohortExcluded": 1,
+    "finalRows": 9,
+    "missingForeignKeyRows": 1
+  },
+  "tags": {
+    "validRows": 16,
+    "rejectedRows": 1,
+    "inputRows": 17,
+    "parseFailures": 0,
+    "missingIds": 0,
+    "invalidTimestamps": 0,
+    "blankTags": 1,
+    "dedupedRows": 16,
+    "duplicateRowsRemoved": 0,
+    "finalRows": 15,
+    "missingForeignKeyRows": 1
+  },
+  "metadataGaps": {
+    "moviesMissingReleaseYear": 2,
+    "moviesMissingGenres": 1,
+    "ratingsWithUnknownReleaseYear": 0,
+    "ratingsWithNoGenres": 0
+  },
+  "paths": {
+    "movies": "C:\\Users\\rox\\Documents\\Big Data\\data\\silver\\smoke\\20261218T153042Z\\movies",
+    "ratings": "C:\\Users\\rox\\Documents\\Big Data\\data\\silver\\smoke\\20261218T153042Z\\ratings",
+    "tags": "C:\\Users\\rox\\Documents\\Big Data\\data\\silver\\smoke\\20261218T153042Z\\tags"
+  },
+  "featuredMovie": {
+    "movieId": 1,
+    "title": "Am\u00e9lie (2001)",
+    "releaseYear": 2001
+  }
+}

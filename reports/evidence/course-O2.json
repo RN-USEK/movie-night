@@ -1,0 +1,659 @@
+{
+  "profile": "course",
+  "story": "O2",
+  "inputs": {
+    "releaseDecade": 1990,
+    "minYear": 1995
+  },
+  "result": [
+    {
+      "_id": 51372,
+      "genres": [
+        "Musical"
+      ],
+      "releaseYear": 1998,
+      "title": "\"Great Performances\" Cats (1998)",
+      "titleSort": "\"great performances\" cats (1998)",
+      "topTags": [
+        {
+          "tag": "musical",
+          "applications": 5
+        },
+        {
+          "tag": "andrew lloyd webber",
+          "applications": 2
+        },
+        {
+          "tag": "filmed play",
+          "applications": 2
+        },
+        {
+          "tag": "based on novel or book",
+          "applications": 1
+        },
+        {
+          "tag": "based on play or musical",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 779,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseYear": 1997,
+      "title": "'Til There Was You (1997)",
+      "titleSort": "'til there was you (1997)",
+      "topTags": [
+        {
+          "tag": "addiction",
+          "applications": 1
+        },
+        {
+          "tag": "apartment",
+          "applications": 1
+        },
+        {
+          "tag": "best friend",
+          "applications": 1
+        },
+        {
+          "tag": "break-up",
+          "applications": 1
+        },
+        {
+          "tag": "childhood friends",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 137082,
+      "genres": [],
+      "releaseYear": 1995,
+      "title": "...And the Earth Did Not Swallow Him (1995)",
+      "titleSort": "...and the earth did not swallow him (1995)",
+      "topTags": []
+    },
+    {
+      "_id": 189013,
+      "genres": [
+        "Drama"
+      ],
+      "releaseYear": 1997,
+      "title": "...First Do No Harm (1997)",
+      "titleSort": "...first do no harm (1997)",
+      "topTags": [
+        {
+          "tag": "based on a true story",
+          "applications": 1
+        },
+        {
+          "tag": "epilepsy",
+          "applications": 1
+        },
+        {
+          "tag": "illness",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 2572,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseYear": 1999,
+      "title": "10 Things I Hate About You (1999)",
+      "titleSort": "10 things i hate about you (1999)",
+      "topTags": [
+        {
+          "tag": "romantic",
+          "applications": 44
+        },
+        {
+          "tag": "heath ledger",
+          "applications": 41
+        },
+        {
+          "tag": "teen",
+          "applications": 37
+        },
+        {
+          "tag": "high school",
+          "applications": 34
+        },
+        {
+          "tag": "comedy",
+          "applications": 32
+        }
+      ]
+    },
+    {
+      "_id": 1367,
+      "genres": [
+        "Adventure",
+        "Children",
+        "Comedy"
+      ],
+      "releaseYear": 1996,
+      "title": "101 Dalmatians (1996)",
+      "titleSort": "101 dalmatians (1996)",
+      "topTags": [
+        {
+          "tag": "disney",
+          "applications": 6
+        },
+        {
+          "tag": "remake",
+          "applications": 6
+        },
+        {
+          "tag": "dogs",
+          "applications": 5
+        },
+        {
+          "tag": "animals",
+          "applications": 2
+        },
+        {
+          "tag": "dr house with more make-up",
+          "applications": 2
+        }
+      ]
+    },
+    {
+      "_id": 77846,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "releaseYear": 1997,
+      "title": "12 Angry Men (1997)",
+      "titleSort": "12 angry men (1997)",
+      "topTags": [
+        {
+          "tag": "good dialogue",
+          "applications": 4
+        },
+        {
+          "tag": "henry fonda",
+          "applications": 2
+        },
+        {
+          "tag": "jury trial",
+          "applications": 2
+        },
+        {
+          "tag": "law",
+          "applications": 2
+        },
+        {
+          "tag": "remake",
+          "applications": 2
+        }
+      ]
+    },
+    {
+      "_id": 81387,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseYear": 1997,
+      "title": "12 Storeys (Shier lou) (1997)",
+      "titleSort": "12 storeys (shier lou) (1997)",
+      "topTags": [
+        {
+          "tag": "singapore",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 2826,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "releaseYear": 1999,
+      "title": "13th Warrior, The (1999)",
+      "titleSort": "13th warrior, the (1999)",
+      "topTags": [
+        {
+          "tag": "michael crichton",
+          "applications": 8
+        },
+        {
+          "tag": "vikings",
+          "applications": 8
+        },
+        {
+          "tag": "fantasy",
+          "applications": 7
+        },
+        {
+          "tag": "myth",
+          "applications": 7
+        },
+        {
+          "tag": "antonio banderas",
+          "applications": 3
+        }
+      ]
+    },
+    {
+      "_id": 1609,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "releaseYear": 1997,
+      "title": "187 (One Eight Seven) (1997)",
+      "titleSort": "187 (one eight seven) (1997)",
+      "topTags": [
+        {
+          "tag": "samuel l. jackson",
+          "applications": 2
+        },
+        {
+          "tag": "attack",
+          "applications": 1
+        },
+        {
+          "tag": "clifton collins jr.",
+          "applications": 1
+        },
+        {
+          "tag": "director: kevin reynolds",
+          "applications": 1
+        },
+        {
+          "tag": "gangster",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 999,
+      "genres": [
+        "Crime",
+        "Film-Noir"
+      ],
+      "releaseYear": 1996,
+      "title": "2 Days in the Valley (1996)",
+      "titleSort": "2 days in the valley (1996)",
+      "topTags": [
+        {
+          "tag": "ensemble cast",
+          "applications": 7
+        },
+        {
+          "tag": "james spader",
+          "applications": 2
+        },
+        {
+          "tag": "murder",
+          "applications": 2
+        },
+        {
+          "tag": "nudity (topless - notable)",
+          "applications": 2
+        },
+        {
+          "tag": "nudity (topless)",
+          "applications": 2
+        }
+      ]
+    },
+    {
+      "_id": 191189,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "releaseYear": 1998,
+      "title": "2 Seconds (1998)",
+      "titleSort": "2 seconds (1998)",
+      "topTags": [
+        {
+          "tag": "bicycle",
+          "applications": 1
+        },
+        {
+          "tag": "bicycle courier",
+          "applications": 1
+        },
+        {
+          "tag": "bicycle messenger",
+          "applications": 1
+        },
+        {
+          "tag": "bicycling",
+          "applications": 1
+        },
+        {
+          "tag": "bike courier",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 197921,
+      "genres": [
+        "Documentary"
+      ],
+      "releaseYear": 1995,
+      "title": "2 x 50 Years of French Cinema (1995)",
+      "titleSort": "2 x 50 years of french cinema (1995)",
+      "topTags": []
+    },
+    {
+      "_id": 2492,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "releaseYear": 1998,
+      "title": "20 Dates (1998)",
+      "titleSort": "20 dates (1998)",
+      "topTags": [
+        {
+          "tag": "biography",
+          "applications": 1
+        },
+        {
+          "tag": "fake documentary",
+          "applications": 1
+        },
+        {
+          "tag": "hidden camera",
+          "applications": 1
+        },
+        {
+          "tag": "mockumentary",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 2504,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseYear": 1999,
+      "title": "200 Cigarettes (1999)",
+      "titleSort": "200 cigarettes (1999)",
+      "topTags": [
+        {
+          "tag": "lower east side",
+          "applications": 2
+        },
+        {
+          "tag": "1980s",
+          "applications": 1
+        },
+        {
+          "tag": "80s",
+          "applications": 1
+        },
+        {
+          "tag": "christina ricci",
+          "applications": 1
+        },
+        {
+          "tag": "courtney love",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 143861,
+      "genres": [
+        "Sci-Fi"
+      ],
+      "releaseYear": 1997,
+      "title": "2103: The Deadly Wake (1997)",
+      "titleSort": "2103: the deadly wake (1997)",
+      "topTags": [
+        {
+          "tag": "ship captain",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 45172,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "releaseYear": 1998,
+      "title": "23 (23 - Nichts ist so wie es scheint) (1998)",
+      "titleSort": "23 (23 - nichts ist so wie es scheint) (1998)",
+      "topTags": [
+        {
+          "tag": "computers",
+          "applications": 2
+        },
+        {
+          "tag": "conspiracy theory",
+          "applications": 2
+        },
+        {
+          "tag": "german",
+          "applications": 2
+        },
+        {
+          "tag": "hacking",
+          "applications": 2
+        },
+        {
+          "tag": "01/12",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 2444,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseYear": 1997,
+      "title": "24 7: Twenty Four Seven (1997)",
+      "titleSort": "24 7: twenty four seven (1997)",
+      "topTags": [
+        {
+          "tag": "boxing",
+          "applications": 2
+        },
+        {
+          "tag": "black and white",
+          "applications": 1
+        },
+        {
+          "tag": "friends",
+          "applications": 1
+        },
+        {
+          "tag": "nottingham",
+          "applications": 1
+        },
+        {
+          "tag": "sport",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 2486,
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseYear": 1998,
+      "title": "24 Hour Woman, The (1998)",
+      "titleSort": "24 hour woman, the (1998)",
+      "topTags": [
+        {
+          "tag": "nervous breakdown",
+          "applications": 1
+        },
+        {
+          "tag": "television producer",
+          "applications": 1
+        },
+        {
+          "tag": "woman director",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 235153,
+      "genres": [
+        "Documentary"
+      ],
+      "releaseYear": 1996,
+      "title": "25 Million Pounds (1996)",
+      "titleSort": "25 million pounds (1996)",
+      "topTags": [
+        {
+          "tag": "thoughtmaybe",
+          "applications": 1
+        },
+        {
+          "tag": "youtube",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 4750,
+      "genres": [
+        "Action",
+        "Children"
+      ],
+      "releaseYear": 1995,
+      "title": "3 Ninjas Knuckle Up (1995)",
+      "titleSort": "3 ninjas knuckle up (1995)",
+      "topTags": [
+        {
+          "tag": "nostalgic",
+          "applications": 2
+        },
+        {
+          "tag": "buddies",
+          "applications": 1
+        },
+        {
+          "tag": "corporate crime",
+          "applications": 1
+        },
+        {
+          "tag": "crime",
+          "applications": 1
+        },
+        {
+          "tag": "danger",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 1739,
+      "genres": [
+        "Action",
+        "Children",
+        "Comedy"
+      ],
+      "releaseYear": 1998,
+      "title": "3 Ninjas: High Noon On Mega Mountain (1998)",
+      "titleSort": "3 ninjas: high noon on mega mountain (1998)",
+      "topTags": [
+        {
+          "tag": "ninja",
+          "applications": 2
+        },
+        {
+          "tag": "1990s",
+          "applications": 1
+        },
+        {
+          "tag": "action hero",
+          "applications": 1
+        },
+        {
+          "tag": "ak 47",
+          "applications": 1
+        },
+        {
+          "tag": "amusement park",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 173785,
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "releaseYear": 1998,
+      "title": "30 Years to Life (1998)",
+      "titleSort": "30 years to life (1998)",
+      "topTags": [
+        {
+          "tag": "dystopia",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 652,
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "releaseYear": 1995,
+      "title": "301, 302 (301/302) (1995)",
+      "titleSort": "301, 302 (301/302) (1995)",
+      "topTags": [
+        {
+          "tag": "anorexic",
+          "applications": 1
+        },
+        {
+          "tag": "chef",
+          "applications": 1
+        },
+        {
+          "tag": "neighbor",
+          "applications": 1
+        }
+      ]
+    },
+    {
+      "_id": 214480,
+      "genres": [
+        "Drama"
+      ],
+      "releaseYear": 1995,
+      "title": "30:e november (1995)",
+      "titleSort": "30:e november (1995)",
+      "topTags": [
+        {
+          "tag": "sweden",
+          "applications": 1
+        }
+      ]
+    }
+  ]
+}

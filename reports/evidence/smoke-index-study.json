@@ -1,0 +1,179 @@
+{
+  "profile": "smoke",
+  "sourceCollection": "movies",
+  "benchmarkCollection": "movies_index_benchmark",
+  "benchmarkDropped": true,
+  "inputs": {
+    "O2": {
+      "releaseDecade": 2000,
+      "minYear": 2001
+    },
+    "O3": {
+      "prefix": "am\u00e9lie"
+    },
+    "O7": {
+      "tag": "paris"
+    }
+  },
+  "resultsEqual": {
+    "O2": true,
+    "O3": true,
+    "O7": true
+  },
+  "indexes": {
+    "O2": {
+      "name": "candidate_o2",
+      "keys": [
+        [
+          "releaseDecade",
+          1
+        ],
+        [
+          "titleSort",
+          1
+        ],
+        [
+          "_id",
+          1
+        ],
+        [
+          "releaseYear",
+          1
+        ]
+      ]
+    },
+    "O3": {
+      "name": "candidate_o3",
+      "keys": [
+        [
+          "titleSort",
+          1
+        ],
+        [
+          "_id",
+          1
+        ]
+      ]
+    },
+    "O7": {
+      "name": "candidate_o7",
+      "keys": [
+        [
+          "topTags.tag",
+          1
+        ]
+      ]
+    }
+  },
+  "o5ServingIndex": {
+    "v": 2,
+    "key": [
+      [
+        "userId",
+        1
+      ],
+      [
+        "addedAt",
+        -1
+      ],
+      [
+        "_id",
+        1
+      ]
+    ]
+  },
+  "table": [
+    {
+      "scenario": "O2",
+      "phase": "before",
+      "nReturned": 3,
+      "documentsExamined": 20,
+      "keysExamined": 0,
+      "milliseconds": 0,
+      "winningPlan": "PROJECTION_SIMPLE -> SORT -> COLLSCAN",
+      "sortStages": [
+        "SORT"
+      ],
+      "pipelineSort": false,
+      "sourceCursor": "PROJECTION_SIMPLE -> SORT -> COLLSCAN",
+      "laterStages": []
+    },
+    {
+      "scenario": "O2",
+      "phase": "after",
+      "nReturned": 3,
+      "documentsExamined": 3,
+      "keysExamined": 4,
+      "milliseconds": 1,
+      "winningPlan": "LIMIT -> PROJECTION_SIMPLE -> FETCH -> IXSCAN",
+      "sortStages": [],
+      "pipelineSort": false,
+      "sourceCursor": "LIMIT -> PROJECTION_SIMPLE -> FETCH -> IXSCAN",
+      "laterStages": []
+    },
+    {
+      "scenario": "O3",
+      "phase": "before",
+      "nReturned": 1,
+      "documentsExamined": 20,
+      "keysExamined": 0,
+      "milliseconds": 0,
+      "winningPlan": "PROJECTION_SIMPLE -> SORT -> COLLSCAN",
+      "sortStages": [
+        "SORT"
+      ],
+      "pipelineSort": false,
+      "sourceCursor": "PROJECTION_SIMPLE -> SORT -> COLLSCAN",
+      "laterStages": []
+    },
+    {
+      "scenario": "O3",
+      "phase": "after",
+      "nReturned": 1,
+      "documentsExamined": 1,
+      "keysExamined": 2,
+      "milliseconds": 3,
+      "winningPlan": "LIMIT -> PROJECTION_SIMPLE -> FETCH -> IXSCAN",
+      "sortStages": [],
+      "pipelineSort": false,
+      "sourceCursor": "LIMIT -> PROJECTION_SIMPLE -> FETCH -> IXSCAN",
+      "laterStages": []
+    },
+    {
+      "scenario": "O7",
+      "phase": "before",
+      "nReturned": 1,
+      "documentsExamined": 20,
+      "keysExamined": 0,
+      "milliseconds": 1,
+      "winningPlan": "PROJECTION_SIMPLE -> COLLSCAN",
+      "sortStages": [],
+      "pipelineSort": true,
+      "sourceCursor": "PROJECTION_SIMPLE -> COLLSCAN",
+      "laterStages": [
+        "$unwind",
+        "$match",
+        "$sort",
+        "$project"
+      ]
+    },
+    {
+      "scenario": "O7",
+      "phase": "after",
+      "nReturned": 1,
+      "documentsExamined": 1,
+      "keysExamined": 1,
+      "milliseconds": 3,
+      "winningPlan": "PROJECTION_SIMPLE -> FETCH -> IXSCAN",
+      "sortStages": [],
+      "pipelineSort": true,
+      "sourceCursor": "PROJECTION_SIMPLE -> FETCH -> IXSCAN",
+      "laterStages": [
+        "$unwind",
+        "$match",
+        "$sort",
+        "$project"
+      ]
+    }
+  ]
+}

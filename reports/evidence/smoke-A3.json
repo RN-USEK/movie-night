@@ -1,0 +1,93 @@
+{
+  "profile": "smoke",
+  "runId": "20261218T153042Z",
+  "questionId": "A3",
+  "method": "DataFrame",
+  "question": "How has each genre\u2019s share of monthly rating activity changed over time?",
+  "denominator": "Each month's share uses that month's unexpanded rating events as the denominator. The cohort has 9 rating events in total.",
+  "answer": "In 2020-01, Action accounts for 100.0% of rating events (1 of 1). The first and last rating months are flagged partial. Genre shares can overlap.",
+  "decision": "Time a Action promotion around 2020-01, and do not treat a flagged boundary month as a full trend.",
+  "rows": 28,
+  "sample": [
+    {
+      "genre": "Action",
+      "ratingMonth": "2020-01",
+      "genreRatingCount": 1,
+      "allRatingCount": 1,
+      "ratingShare": 1.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Comedy",
+      "ratingMonth": "2017-07",
+      "genreRatingCount": 2,
+      "allRatingCount": 2,
+      "ratingShare": 1.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Romance",
+      "ratingMonth": "2017-07",
+      "genreRatingCount": 2,
+      "allRatingCount": 2,
+      "ratingShare": 1.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Sci-Fi",
+      "ratingMonth": "2020-01",
+      "genreRatingCount": 1,
+      "allRatingCount": 1,
+      "ratingShare": 1.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Action",
+      "ratingMonth": "2017-07",
+      "genreRatingCount": 0,
+      "allRatingCount": 2,
+      "ratingShare": 0.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Adventure",
+      "ratingMonth": "2017-07",
+      "genreRatingCount": 0,
+      "allRatingCount": 2,
+      "ratingShare": 0.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Adventure",
+      "ratingMonth": "2020-01",
+      "genreRatingCount": 0,
+      "allRatingCount": 1,
+      "ratingShare": 0.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Comedy",
+      "ratingMonth": "2020-01",
+      "genreRatingCount": 0,
+      "allRatingCount": 1,
+      "ratingShare": 0.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "2017-07",
+      "genreRatingCount": 0,
+      "allRatingCount": 2,
+      "ratingShare": 0.0,
+      "partialMonth": false
+    },
+    {
+      "genre": "Drama",
+      "ratingMonth": "2020-01",
+      "genreRatingCount": 0,
+      "allRatingCount": 1,
+      "ratingShare": 0.0,
+      "partialMonth": false
+    }
+  ]
+}

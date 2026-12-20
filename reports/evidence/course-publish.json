@@ -1,0 +1,37 @@
+{
+  "profile": "course",
+  "database": "movie_night",
+  "runId": "20261218T155006Z",
+  "previousRunId": "20261218T155006Z",
+  "ratingEvents": 2594645,
+  "cohortMean": 3.547,
+  "counts": {
+    "gold_movie_scores": 37673,
+    "gold_genre_decade": 245,
+    "gold_genre_monthly": 6327,
+    "gold_divisive": 3933,
+    "gold_collection_tags": 190
+  },
+  "indexes": {
+    "gold_movie_scores": [
+      "gold_scores_volume",
+      "gold_scores_gems"
+    ],
+    "gold_genre_decade": [
+      "gold_decade_genre"
+    ],
+    "gold_genre_monthly": [
+      "gold_monthly_genre"
+    ],
+    "gold_for_you": [
+      "gold_for_you_user"
+    ],
+    "gold_divisive": [
+      "gold_divisive_rank"
+    ],
+    "gold_collection_tags": [
+      "gold_tags_genre"
+    ],
+    "pipeline_state": []
+  }
+}

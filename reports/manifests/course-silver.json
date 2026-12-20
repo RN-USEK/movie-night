@@ -1,0 +1,65 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "createdAt": "2026-12-18T15:51:32.902942+00:00",
+  "cohortSalt": "movie-night-v1:",
+  "cohortSize": 16000,
+  "moviesFromConnector": 87585,
+  "checksums": {
+    "links.csv": "8f033867bcb4e6be8792b21468b4fa6e",
+    "movies.csv": "0df90835c19151f9d819d0822e190797",
+    "ratings.csv": "cf12b74f9ad4b94a011f079e26d4270a",
+    "tags.csv": "963bf4fa4de6b8901868fddd3eb54567"
+  },
+  "python": "3.11.9",
+  "spark": "4.0.5",
+  "pymongo": "4.19.0",
+  "connector": "org.mongodb.spark:mongo-spark-connector_2.13:11.1.0",
+  "sparkMaster": "local[4]",
+  "timeZone": "UTC",
+  "ratings": {
+    "validRows": 32000204,
+    "rejectedRows": 0,
+    "inputRows": 32000204,
+    "parseFailures": 0,
+    "missingIds": 0,
+    "invalidRatings": 0,
+    "invalidTimestamps": 0,
+    "conflictingPairs": 0,
+    "dedupedRows": 32000204,
+    "duplicateRowsRemoved": 0,
+    "inCohortRows": 2594645,
+    "cohortExcluded": 29405559,
+    "finalRows": 2594645,
+    "missingForeignKeyRows": 0
+  },
+  "tags": {
+    "validRows": 2000063,
+    "rejectedRows": 9,
+    "inputRows": 2000072,
+    "parseFailures": 3,
+    "missingIds": 0,
+    "invalidTimestamps": 0,
+    "blankTags": 6,
+    "dedupedRows": 2000062,
+    "duplicateRowsRemoved": 1,
+    "finalRows": 2000062,
+    "missingForeignKeyRows": 0
+  },
+  "metadataGaps": {
+    "moviesMissingReleaseYear": 617,
+    "moviesMissingGenres": 7080,
+    "ratingsWithUnknownReleaseYear": 2816,
+    "ratingsWithNoGenres": 4272
+  },
+  "paths": {
+    "movies": "C:\\Users\\rox\\Documents\\Big Data\\data\\silver\\course\\20261218T155006Z\\movies",
+    "ratings": "C:\\Users\\rox\\Documents\\Big Data\\data\\silver\\course\\20261218T155006Z\\ratings",
+    "tags": "C:\\Users\\rox\\Documents\\Big Data\\data\\silver\\course\\20261218T155006Z\\tags"
+  },
+  "featuredMovie": {
+    "movieId": 1,
+    "title": "Toy Story (1995)",
+    "releaseYear": 1995
+  }
+}

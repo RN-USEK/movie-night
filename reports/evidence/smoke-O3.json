@@ -1,0 +1,20 @@
+{
+  "profile": "smoke",
+  "story": "O3",
+  "inputs": {
+    "prefix": "am\u00e9lie"
+  },
+  "result": {
+    "prefix": "am\u00e9lie",
+    "normalizedPrefix": "am\u00e9lie",
+    "pattern": "^am\u00e9lie",
+    "items": [
+      {
+        "_id": 1,
+        "releaseYear": 2001,
+        "title": "Am\u00e9lie (2001)",
+        "titleSort": "am\u00e9lie (2001)"
+      }
+    ]
+  }
+}

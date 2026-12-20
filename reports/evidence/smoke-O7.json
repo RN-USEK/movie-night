@@ -1,0 +1,18 @@
+{
+  "profile": "smoke",
+  "story": "O7",
+  "inputs": {
+    "tag": "paris"
+  },
+  "result": {
+    "tag": "paris",
+    "items": [
+      {
+        "_id": 1,
+        "title": "Am\u00e9lie (2001)",
+        "tag": "paris",
+        "applications": 3
+      }
+    ]
+  }
+}

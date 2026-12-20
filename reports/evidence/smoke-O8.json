@@ -1,0 +1,23 @@
+{
+  "profile": "smoke",
+  "story": "O8",
+  "inputs": {
+    "userId": 2,
+    "movieId": 3,
+    "source": "user"
+  },
+  "result": {
+    "created": true,
+    "repeatCreated": false,
+    "addedAtUnchanged": true,
+    "rowCountUnchanged": true,
+    "entry": {
+      "_id": "2:3",
+      "userId": 2,
+      "movieId": 3,
+      "title": "Multi Genre (1999)",
+      "addedAt": "2026-11-10T07:28:14+00:00",
+      "source": "user"
+    }
+  }
+}

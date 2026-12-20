@@ -1,0 +1,87 @@
+{
+  "profile": "course",
+  "runId": "20261218T155006Z",
+  "questionId": "A6",
+  "method": "DataFrame",
+  "question": "Which viewer-applied tags could label collections within each genre?",
+  "denominator": "Cleaned tag events, including viewers outside the 2594645-event rating cohort. A tag needs 20 distinct taggers.",
+  "answer": "In Sci-Fi, \u201csci-fi\u201d comes from 2721 distinct viewers and 11166 applications. 14577 of 15847 taggers are outside the rating cohort.",
+  "decision": "Label a Sci-Fi collection with \u201csci-fi\u201d.",
+  "rows": 190,
+  "sample": [
+    {
+      "genre": "Sci-Fi",
+      "rank": 1,
+      "tag": "sci-fi",
+      "distinctTaggers": 2721,
+      "applications": 11166
+    },
+    {
+      "genre": "Action",
+      "rank": 1,
+      "tag": "sci-fi",
+      "distinctTaggers": 2161,
+      "applications": 6996
+    },
+    {
+      "genre": "Comedy",
+      "rank": 1,
+      "tag": "comedy",
+      "distinctTaggers": 2028,
+      "applications": 8360
+    },
+    {
+      "genre": "Action",
+      "rank": 2,
+      "tag": "action",
+      "distinctTaggers": 1871,
+      "applications": 8394
+    },
+    {
+      "genre": "Comedy",
+      "rank": 2,
+      "tag": "funny",
+      "distinctTaggers": 1841,
+      "applications": 6551
+    },
+    {
+      "genre": "Adventure",
+      "rank": 1,
+      "tag": "sci-fi",
+      "distinctTaggers": 1808,
+      "applications": 4747
+    },
+    {
+      "genre": "Drama",
+      "rank": 1,
+      "tag": "atmospheric",
+      "distinctTaggers": 1807,
+      "applications": 6510
+    },
+    {
+      "genre": "Thriller",
+      "rank": 1,
+      "tag": "twist ending",
+      "distinctTaggers": 1796,
+      "applications": 4830
+    },
+    {
+      "genre": "Drama",
+      "rank": 2,
+      "tag": "thought-provoking",
+      "distinctTaggers": 1684,
+      "applications": 4088
+    },
+    {
+      "genre": "Drama",
+      "rank": 3,
+      "tag": "surreal",
+      "distinctTaggers": 1682,
+      "applications": 4787
+    }
+  ],
+  "taggers": {
+    "distinctTaggers": 15847,
+    "outsideRatingCohort": 14577
+  }
+}

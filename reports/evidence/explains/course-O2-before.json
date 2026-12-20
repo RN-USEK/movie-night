@@ -1,0 +1,183 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "movie_night.movies_index_benchmark",
+    "indexFilterSet": false,
+    "parsedQuery": {
+      "$and": [
+        {
+          "releaseDecade": {
+            "$eq": 1990
+          }
+        },
+        {
+          "releaseYear": {
+            "$gte": 1995
+          }
+        }
+      ]
+    },
+    "queryHash": "80036F71",
+    "planCacheKey": "80036F71",
+    "optimizationTimeMillis": 0,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "winningPlan": {
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+        "title": 1,
+        "releaseYear": 1,
+        "genres": 1,
+        "topTags": 1,
+        "titleSort": 1
+      },
+      "inputStage": {
+        "stage": "SORT",
+        "sortPattern": {
+          "titleSort": 1,
+          "_id": 1
+        },
+        "memLimit": 104857600,
+        "limitAmount": 25,
+        "type": "simple",
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              {
+                "releaseDecade": {
+                  "$eq": 1990
+                }
+              },
+              {
+                "releaseYear": {
+                  "$gte": 1995
+                }
+              }
+            ]
+          },
+          "direction": "forward"
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 25,
+    "executionTimeMillis": 73,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 87585,
+    "executionStages": {
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 25,
+      "executionTimeMillisEstimate": 6,
+      "works": 87612,
+      "advanced": 25,
+      "needTime": 87586,
+      "needYield": 0,
+      "saveState": 87,
+      "restoreState": 87,
+      "isEOF": 1,
+      "transformBy": {
+        "title": 1,
+        "releaseYear": 1,
+        "genres": 1,
+        "topTags": 1,
+        "titleSort": 1
+      },
+      "inputStage": {
+        "stage": "SORT",
+        "nReturned": 25,
+        "executionTimeMillisEstimate": 6,
+        "works": 87612,
+        "advanced": 25,
+        "needTime": 87586,
+        "needYield": 0,
+        "saveState": 87,
+        "restoreState": 87,
+        "isEOF": 1,
+        "sortPattern": {
+          "titleSort": 1,
+          "_id": 1
+        },
+        "memLimit": 104857600,
+        "limitAmount": 25,
+        "type": "simple",
+        "totalDataSizeSorted": 12509,
+        "usedDisk": false,
+        "spills": 0,
+        "spilledDataStorageSize": 0,
+        "inputStage": {
+          "stage": "COLLSCAN",
+          "filter": {
+            "$and": [
+              {
+                "releaseDecade": {
+                  "$eq": 1990
+                }
+              },
+              {
+                "releaseYear": {
+                  "$gte": 1995
+                }
+              }
+            ]
+          },
+          "nReturned": 4627,
+          "executionTimeMillisEstimate": 6,
+          "works": 87586,
+          "advanced": 4627,
+          "needTime": 82958,
+          "needYield": 0,
+          "saveState": 87,
+          "restoreState": 87,
+          "isEOF": 1,
+          "direction": "forward",
+          "docsExamined": 87585
+        }
+      }
+    }
+  },
+  "command": {
+    "find": "movies_index_benchmark",
+    "filter": {
+      "releaseDecade": 1990,
+      "releaseYear": {
+        "$gte": 1995
+      }
+    },
+    "projection": {
+      "title": 1,
+      "releaseYear": 1,
+      "genres": 1,
+      "topTags": 1,
+      "titleSort": 1
+    },
+    "sort": {
+      "titleSort": 1,
+      "_id": 1
+    },
+    "limit": 25,
+    "$db": "movie_night"
+  },
+  "serverInfo": {
+    "host": "c91d5f4bd807",
+    "port": 27017,
+    "version": "7.0.45",
+    "gitVersion": "a52313e13ab55c9bddf7c3ff91dab286fa381796"
+  },
+  "serverParameters": {
+    "internalQueryFacetBufferSizeBytes": 104857600,
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+    "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryMaxAddToSetBytes": 104857600,
+    "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+    "internalQueryFrameworkControl": "forceClassicEngine"
+  },
+  "ok": 1.0
+}

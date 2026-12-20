@@ -1,0 +1,33 @@
+{
+  "profile": "smoke",
+  "runId": "20261218T153042Z",
+  "questionId": "A5",
+  "method": "Spark SQL",
+  "question": "Which heavily rated titles divide opinion and may benefit from targeted placement?",
+  "denominator": "Titles with at least 2 ratings. Percentiles use percentile_approx. The cohort has 9 rating events.",
+  "answer": "Popular Fallback (2005) has the widest interquartile range among titles with at least 2 ratings: 1.500 (median 3.000, 2 ratings).",
+  "decision": "Give Popular Fallback (2005) a targeted slot for viewers who like a debate, rather than using it as a safe default.",
+  "rows": 2,
+  "sample": [
+    {
+      "movieId": 9,
+      "title": "Popular Fallback (2005)",
+      "ratingCount": 2,
+      "p25": 3.0,
+      "median": 3.0,
+      "p75": 4.5,
+      "iqr": 1.5,
+      "rank": 1
+    },
+    {
+      "movieId": 1,
+      "title": "Am\u00e9lie (2001)",
+      "ratingCount": 4,
+      "p25": 3.5,
+      "median": 3.5,
+      "p75": 4.0,
+      "iqr": 0.5,
+      "rank": 2
+    }
+  ]
+}

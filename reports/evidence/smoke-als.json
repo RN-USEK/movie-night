@@ -1,0 +1,70 @@
+{
+  "profile": "smoke",
+  "runId": "20261110T114000Z",
+  "cutoff": "2020-01-01T00:00:00Z",
+  "settings": {
+    "seed": 610,
+    "rank": 16,
+    "regParam": 0.1,
+    "maxIter": 8,
+    "implicitPrefs": false,
+    "ratingScale": "raw half-star ratings, no rescaling"
+  },
+  "split": {
+    "trainRows": 4,
+    "testRowsBeforeExclusion": 6,
+    "excludedPairsSeenInTraining": 1,
+    "testRows": 5,
+    "trainUsers": 3,
+    "trainItems": 2,
+    "testUsers": 4,
+    "testItems": 5,
+    "trainPartitions": {
+      "partitions": 32,
+      "nonempty": 4
+    },
+    "testPartitions": {
+      "partitions": 32,
+      "nonempty": 5
+    }
+  },
+  "coverage": {
+    "warmRows": 1,
+    "unknownUserRows": 2,
+    "unknownItemRows": 3,
+    "predictionCoverage": 0.2,
+    "testUserOverlap": 0.75,
+    "testItemOverlap": 0.4
+  },
+  "rmse": {
+    "warmAls": 2.1997525691986084,
+    "warmBaseline": 1.375,
+    "warmRows": 1,
+    "fullAlsWithMeanFill": 1.4423183674692546,
+    "fullBaseline": 1.220911544707478,
+    "fullRows": 5,
+    "trainingMean": 3.125
+  },
+  "answer": "On the same 1 warm test row, ALS RMSE is 2.1998 and the training-mean baseline is 1.3750, so ALS is higher on that shared set. On all 5 held-out rows, with the training mean filling cold predictions, ALS RMSE is 1.4423 and the baseline is 1.2209.",
+  "serving": {
+    "cohortSize": 2,
+    "minRatings": 1,
+    "users": [
+      {
+        "userId": 3,
+        "sampleRank": 1,
+        "method": "mixed"
+      },
+      {
+        "userId": 4,
+        "sampleRank": 2,
+        "method": "mixed"
+      }
+    ],
+    "candidatesRequested": 50,
+    "listSize": 10,
+    "published": 2,
+    "refitOn": "all silver ratings after the held-out evaluation",
+    "modelPath": "/home/rab/Documents/Master/Big Data/data/models/smoke/20261110T114000Z/als"
+  }
+}
